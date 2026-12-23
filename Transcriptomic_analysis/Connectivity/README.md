@@ -71,4 +71,7 @@ Note: No phenotype data present.
 ### Fst analysis
 [Fst.R](Fst.R) runs Fst analysis, visualises the results via heatmap and a PCA plot.
 
+### Cluster projection
+[admx.projection.sh](admx.projection.sh) runs cluster projection onto 13 samples excluded from the main pop gen analysis dues to missingness filter. Projected cluster assignment will be used in downstream transcriptomic analyses with cluster as a covariate.
+
 
