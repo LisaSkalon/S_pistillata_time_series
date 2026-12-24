@@ -1,0 +1,70 @@
+gene ID	PFAM	gene_name	total UMIs	% UMIs	median fc	tf
+Spis_XP_022783415_1	F5_F8_type_C/TSP_1/TSP_1/VWA/VWA/VWA/TSP_1/F5_F8_type_C/	hemicentin_1	4674	86.36	16.05	no
+Spis_XP_022793606_1		uncharacterized protein LOC111332517 isoform X1	4561	87.43	8.52	no
+Spis_XP_022801333_1	cEGF/EGF_CA/	mucin-like protein	2887	85.67	5.91	no
+Spis_XP_022788453_1	DOMON/DOMON/	monooxygenase_DBH_like_1	2714	44.14	5.72	no
+Spis_XP_022803870_1		uncharacterized protein DDB_G0290685-like isoform X1	1996	79.68	5.34	no
+Spis_XP_022781863_1		uncharacterized protein LOC111322909 isoform X1	1074	72.37	4.94	no
+Spis_XP_022807726_1		uncharacterized protein LOC111344738 isoform X1	1840	31.31	4.88	no
+Spis_XP_022798766_1	p450/	CYP.HG1.16:CYP17A1/CYP21A2	1308	35.93	4.04	no
+Spis_XP_022784314_1	PG_binding_1/Peptidase_M10/Hemopexin/Hemopexin/Hemopexin/	matrix_metallopeptidase_3	1924	29.5	3.94	no
+Spis_XP_022799527_1		LOW QUALITY PROTEIN: uncharacterized protein LOC111337480	1438	27.06	3.71	no
+Spis_XP_022790491_1	7tm_1/	GPCR-rhodopsin.HG3.80:NA	1795	38.19	3.7	no
+Spis_XP_022784340_1	Peptidase_M10/Hemopexin/Hemopexin/	matrix_metallopeptidase_25	1683	36.48	3.64	no
+Spis_XP_022805361_1		vascular endothelial growth factor C-like isoform X2	955	53.29	3.59	no
+Spis_XP_022803859_1		histone H3.v1-like, partial	1358	28.42	3.45	no
+Spis_XP_022786110_1	Insulin/	uncharacterized protein LOC111326394	997	59.1	3.37	no
+Spis_XP_022783243_1		uncharacterized protein LOC111324028	736	42.94	3.3	no
+Spis_XP_022786186_1	BCCT/PLAC8/	uncharacterized protein LOC111326449	914	30.63	3.27	no
+Spis_XP_022780954_1	Transferrin/	melanotransferrin	1619	45.67	3.16	no
+Spis_XP_022807725_1		uncharacterized protein LOC111344737	818	54.14	3.16	no
+Spis_XP_022789892_1	Pkinase/	myosin_light_chain_kinase	853	19.04	3.1	no
+Spis_XP_022803662_1		uncharacterized protein LOC111340998 isoform X2	630	44.12	3.06	no
+Spis_XP_022810075_1		uncharacterized protein LOC111347079	1322	37.59	3.05	no
+Spis_XP_022799082_1		CUB domain-containing protein-like isoform X1	3296	84.9	3.03	no
+Spis_XP_022786939_1		glycoprotein_2	607	77.52	2.95	no
+Spis_XP_022789440_1	MNNL/DSL/EGF/EGF/EGF/	DSL.HG1.0:DLL1/DLL4/JAG1/JAG2	809	37.87	2.95	no
+Spis_XP_022806382_1	ShK/ShK/CAP/	GLI_pathogenesis_related_2	1719	85.14	2.94	no
+Spis_XP_022802583_1	HEPN_DZIP3/TPR_8/zf-CHY/	DAZ_interacting_zinc_finger_protein_3	780	16.01	2.77	no
+Spis_XP_022787092_1	DUF3504/	uncharacterized protein LOC111327226	710	61.05	2.76	no
+Spis_XP_022787678_1	CAP/	GLI_pathogenesis_related_2	2244	67.84	2.75	no
+Spis_XP_022804608_1	Ig_3/Ig_3/Bravo_FIGEY/	neuronal_cell_adhesion_molecule	1348	21.41	2.74	no
+Spis_XP_022785997_1		uncharacterized protein LOC111326297	761	85.31	2.73	no
+Spis_XP_022796523_1	CUB/CUB/	cubilin	806	87.7	2.73	no
+Spis_XP_022803836_1	Pkinase_Tyr/	Pkinase.HG5.7:like:EPHA1/EPHA2/EPHA3/EPHA4/EPHA5/EPHA6/EPHA7/EPHA8/EPHA10/EPHB1/EPHB2/EPHB3/EPHB4/EPHB6:likeclu:1	591	77.97	2.69	no
+Spis_XP_022798601_1	Spond_N/	spondin_2	1469	37.8	2.64	no
+Spis_XP_022804303_1	Astacin/	meprin_A_subunit_alpha	2058	87.06	2.64	no
+Spis_XP_022799529_1		nephronectin	727	23.35	2.62	no
+Spis_XP_022788808_1	Forkhead/	Forkhead.NA	542	79.59	2.61	yes
+Spis_XP_022783421_1	fn3/Pkinase_Tyr/	Pkinase.HG2.13:TEK/TIE1	1221	16.46	2.59	no
+Spis_XP_022800496_1	EF-hand_5/EF-hand_5/EF-hand_8/	reticulocalbin_1	797	27.02	2.59	no
+Spis_XP_022781165_1	L_HMGIC_fpl/	LHFPL_tetraspan_subfamily_member_4	488	78.21	2.52	no
+Spis_XP_022796983_1	SH3_1/PX/SH3_1/SH3_1/SH3_1/	SH3_and_PX_domains_2A	432	41.9	2.52	no
+Spis7630_1			612	45.13	2.5	no
+Spis_XP_022796208_1		LOW QUALITY PROTEIN: uncharacterized protein LOC111334664	1530	10.06	2.5	no
+Spis_XP_022791118_1		uncharacterized protein LOC111330517	560	58.21	2.46	no
+Spis_XP_022779869_1	Catalase/Catalase-rel/	catalase	1429	21.51	2.44	no
+Spis_XP_022801462_1	Band_3_cyto/HCO3_cotransp/	solute_carrier_family_4_member_10	983	23.58	2.44	no
+Spis_XP_022804580_1	Ferric_reduct/FAD_binding_8/NAD_binding_6/	cytochrome_b_245_beta_chain	485	45.12	2.42	no
+Spis18492_1			487	81.71	2.41	no
+Spis_XP_022794883_1		uncharacterized protein LOC111333548	434	67.6	2.41	no
+Spis_XP_022810032_1	I-set/I-set/Ig_2/	contactin_2	781	32.57	2.39	no
+Spis15868_1			323	41.68	2.36	no
+Spis_XP_022793831_1		uncharacterized protein LOC111332681	760	51.18	2.35	no
+Spis_XP_022796205_1	EF-hand_7/EF-hand_7/EF-hand_5/	reticulocalbin_1	329	35.92	2.31	no
+Spis_XP_022798140_1	Tropomyosin/	uncharacterized protein LOC111336328	527	29.15	2.29	no
+Spis_XP_022786172_1	Cytochrom_B561/	ferric_chelate_reductase_1	414	20.89	2.26	no
+Spis_XP_022802239_1	VWA/	cache_domain_containing_1	476	53.6	2.26	no
+Spis_XP_022779802_1	Lipase/	pancreatic_lipase_related_protein_1	451	72.39	2.14	no
+Spis_XP_022784720_1	TIMP/	uncharacterized protein LOC111325220 isoform X1	747	26.12	2.14	no
+Spis_XP_022781854_1	CH/GAS2/	growth_arrest_specific_2_like_2	414	18.35	2.13	no
+Spis_XP_022795168_1	TSP_1/VWA/	collagen_type_XIV_alpha_1_chain	573	19.79	2.12	no
+Spis_XP_022788596_1	CH/CH/CH/Filamin/Filamin/Filamin/Filamin/Filamin/Filamin/Filamin/Filamin/Filamin/Filamin/Filamin/	filamin_A	263	40.9	2.1	no
+Spis_XP_022797732_1		uncharacterized protein LOC111335985	469	57.41	2.1	no
+Spis_XP_022793177_1	I-set/Ig_3/Ig_3/Ig_3/fn3/fn3/	fibronectin.HG16.0:like:LY75/MMP9/MRC1/MRC2/NCAM1/NCAM2/PLA2R1/SEL1L:likeclu:3/7/8	752	16.67	2.09	no
+Spis_XP_022807817_1	F5_F8_type_C/F5_F8_type_C/fn3/fn3/fn3/PTP_tm/	protein_tyrosine_phosphatase_receptor_type_D	457	24.35	2.08	no
+Spis_XP_022797547_1	APP_N/APP_Cu_bd/APP_E2/APP_amyloid/	amyloid_beta_precursor_like_protein_2	1004	18.43	2.07	no
+Spis_XP_022791446_1	EGF_3/Fasciclin/Fasciclin/EGF_3/EGF_3/Fasciclin/Fasciclin/EGF_3/EGF_3/Fasciclin/Fasciclin/EGF_3/Fasciclin/	stabilin_2	526	49.86	2.06	no
+Spis_XP_022780307_1	ANF_receptor/Pkinase_Tyr/Guanylate_cyc/	ANF_receptor.HG3.13:like:GUCY2D/GUCY2F/NPR1/NPR2/NPR3:likeclu:1/7	313	24.23	2.05	no
+Spis_XP_022807637_1		uncharacterized protein LOC111344656	320	78.24	2.05	no
+Spis_XP_022783445_1	Cupin_8/	CupinJmjC.HG2.3:NA	486	76.18	2.04	no

@@ -1,0 +1,106 @@
+gene ID	PFAM	gene_name	total UMIs	% UMIs	median fc	tf
+Spis_XP_022801064_1		uncharacterized protein LOC111338799	1898	80.05	37.43	no
+Spis_XP_022795842_1		uncharacterized protein LOC111334385	1528	83.45	22.22	no
+Spis_XP_022779205_1	Endonuclease_NS/	uncharacterized protein LOC111320773	569	84.05	16.63	no
+Spis_XP_022801045_1		uncharacterized protein LOC111338782 isoform X2	812	83.63	16.01	no
+Spis_XP_022795855_1		uncharacterized protein LOC111334401	914	80.88	15.72	no
+Spis_XP_022799073_1	Lectin_C/	Lectin_C.HG8.0:NA	519	79	11.28	no
+Spis_XP_022801053_1		uncharacterized protein LOC111338789	312	82.98	9.16	no
+Spis_XP_022802946_1	IRF/	IRF.IRF1/IRF2	152	60.8	7.68	yes
+Spis21300_1			149	45.85	6.79	no
+Spis_XP_022806885_1	Peptidase_C14/	uncharacterized protein LOC111343949 isoform X1	140	28.81	5.97	no
+Spis_XP_022783044_1	ApeC/CUB/	uncharacterized protein LOC111323869	126	28.25	5.71	no
+Spis_XP_022783628_1		uncharacterized protein LOC111324347	90	30	5.59	no
+Spis_XP_022782222_1	HSP20/HSP20/HSP20/HSP20/	crystallin_alpha_B	258	5.82	5.58	no
+Spis_XP_022804824_1	BAG/	BAG_cochaperone_5	184	47.06	5.53	no
+Spis23808_1			107	68.59	5.52	no
+Spis_XP_022794272_1	Vault_2/Vault/Vault/Vault/Vault_2/Vault/Vault_4/Vault_3/MVP_shoulder/	major_vault_protein	164	10.24	5.45	no
+Spis_XP_022786266_1		transmembrane_protein_272	181	52.01	5.31	no
+Spis_XP_022801965_1		uncharacterized protein LOC111339551	111	18.2	5.31	no
+Spis_XP_022793052_1	UQ_con/	ubiquitin_conjugating_enzyme_E2_W	188	43.02	5.19	no
+Spis_XP_022802904_1	Vault_2/Vault/Vault/Vault/Vault_2/Vault/Vault_4/Vault_3/MVP_shoulder/	major_vault_protein	79	26.87	5.03	no
+Spis_XP_022779048_1	HSP70/	heat_shock_protein_family_A_Hsp70_member_8	71	39.44	4.64	no
+Spis_XP_022807348_1		uncharacterized protein LOC111344388	80	43.01	4.38	no
+Spis_XP_022788614_1	NACHT/LRR_6/LRR_6/LRR_6/LRR_6/LRR_6/LRR_6/LRR_6/	NLR_family_pyrin_domain_containing_12	100	5.65	4.21	no
+Spis_XP_022782478_1	Transglut_core/PAW/PAW/	N_glycanase_1	131	29.91	4.07	no
+Spis_XP_022809874_1		uncharacterized protein LOC111346877	55	45.45	3.9	no
+Spis_XP_022808070_1	Peptidase_C14/	caspase_3	179	66.54	3.81	no
+Spis_XP_022780407_1	La/SUZ-C/	La.HG1.3:LARP6	148	6.24	3.76	no
+Spis_XP_022791426_1	TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/CHAT/	tetratricopeptide_repeat_domain_28	48	50	3.75	no
+Spis_XP_022790844_1		uncharacterized protein LOC111330277	84	25	3.72	no
+Spis9858_1			75	53.57	3.7	no
+Spis_XP_022782433_1		uncharacterized protein LOC111323372	63	42.57	3.68	no
+Spis_XP_022795687_1	BRCT/PARP_reg/PARP/VIT/VWA_3/	poly_ADP_ribose_polymerase_family_member_4	80	9.71	3.65	no
+Spis_XP_022779143_1		probable E3 ubiquitin-protein ligase RNF144A-B	230	78.77	3.6	no
+Spis_XP_022800688_1	Frag1/	DNA_damage_regulated_autophagy_modulator_1	74	25.61	3.56	no
+Spis6626_1			49	15.56	3.51	no
+Spis_XP_022810474_1	TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/CHAT/	tetratricopeptide_repeat_domain_28	51	44.35	3.51	no
+Spis_XP_022782434_1		uncharacterized protein LOC111323373	43	28.48	3.24	no
+Spis_XP_022801471_1	Phytochelatin/	glutathione gamma-glutamylcysteinyltransferase 1-like	54	57.45	3.24	no
+Spis_XP_022795880_1	RHD_DNA_bind/RHD_dimer/	RHD_Rel.NFAT5/NFATC1/NFATC2/NFATC3/NFATC4	101	2.63	3.22	yes
+Spis_XP_022785683_1		tetratricopeptide_repeat_domain_4	47	20.7	3.18	no
+Spis_XP_022801441_1	Homeodomain/	Homeodomains.NA	55	5.75	3.17	yes
+Spis_XP_022803680_1	RRM_1/RRM_1/	RRM.HG1.20:HNRNPAB/HNRNPD/HNRNPDL	92	2.13	3.11	no
+Spis_XP_022783527_1		uncharacterized protein LOC111324274	36	29.75	3.1	no
+Spis_XP_022785667_1	PRAS/	uncharacterized protein LOC111326006	85	10.37	3.09	no
+Spis_XP_022809496_1	Lectin_C/	Lectin_C.HG7.4:NA	62	9.51	3.07	no
+Spis_XP_022810471_1	NACHT/LRR_6/	NLR_family_pyrin_domain_containing_12	57	5.88	3.05	no
+Spis_XP_022792601_1	PTR2/	solute_carrier_family_15_member_4	39	21.2	2.98	no
+Spis_XP_022791466_1		tetratricopeptide_repeat_domain_4	37	28.03	2.97	no
+Spis_XP_022778158_1		uncharacterized protein LOC111319680	38	77.55	2.96	no
+Spis_XP_022800931_1	GTP_EFTU/GTP_EFTU_D2/IF-2/	eukaryotic_translation_initiation_factor_5B	110	2.81	2.91	no
+Spis_XP_022802730_1	HEPN_DZIP3/Filamin/DUF5128/	DAZ_interacting_zinc_finger_protein_3	33	33	2.89	no
+Spis_XP_022809869_1	GBP_C/	guanylate_binding_protein_7	34	44.74	2.87	no
+Spis_XP_022800289_1	DEAD/Helicase_C/HA2/OB_NTP_bind/	DEAD.HG2.7:DHX40	26	16.35	2.78	no
+Spis_XP_022804823_1	DnaJ/DnaJ_C/	DnaJ_heat_shock_protein_family_Hsp40_member_B4	55	12.88	2.78	no
+Spis_XP_022795430_1	CC2-LZ/	TNFAIP3-interacting protein 3-like isoform X2	84	3.45	2.77	no
+Spis_XP_022782731_1	TPR_12/TPR_7/TPR_12/TPR_12/TPR_12/	tetratricopeptide_repeat_domain_4	28	13.27	2.69	no
+Spis_XP_022803268_1		uncharacterized protein LOC111340654, partial	31	21.83	2.69	no
+Spis_XP_022792639_1	bZIP_1/	bZIP.ATF3/JDP2	34	26.56	2.63	yes
+Spis_XP_022788633_1	ig/I-set/Ig_3/Ig_3/Ig_3/fn3/	fibronectin.HG29.1:IGSF9	57	2.38	2.62	no
+Spis_XP_022787195_1	HEXIM/	protein HEXIM-like isoform X2	64	5.88	2.61	no
+Spis_XP_022802268_1	Tyrosinase/Tyrosinase/	tyrosinase	40	16.6	2.6	no
+Spis_XP_022810470_1		uncharacterized protein LOC111347496	31	18.24	2.6	no
+Spis_XP_022804709_1	Pkinase/	Pkinase.HG51.1:MAPK4/MAPK6	58	2.42	2.58	no
+Spis_XP_022787469_1	TPR_7/TPR_12/TPR_12/TPR_12/CHAT/	tetratricopeptide_repeat_domain_28	25	19.23	2.57	no
+Spis_XP_022800233_1	Ifi-6-16/	interferon alpha-inducible protein 27-like protein 1	60	2.06	2.55	no
+Spis_XP_022777711_1		uncharacterized protein LOC111319151	26	13.4	2.54	no
+Spis_XP_022788594_1		uncharacterized protein LOC111328431, partial	92	2.42	2.54	no
+Spis_XP_022793165_1	Drf_GBD/Drf_FH3/Drf_FH1/FH2/	inverted_formin_FH2_and_WH2_domain_containing	44	3.03	2.54	no
+Spis_XP_022782257_1	Pkinase/Pkinase_C/Pkinase/	Pkinase.HG120.0:RPS6KA4/RPS6KA5	42	5.26	2.47	no
+Spis_XP_022784520_1	Ets/	Ets.like:AC020909/EHF/ELF1/ELF2/ELF3/ELF4/ELF5/ETV6/ETV7/SPDEF/SPI1/SPIB/SPIC	35	1.91	2.47	yes
+Spis_XP_022787976_1	HipN/STI1/	ST13_Hsp70_interacting_protein	35	3.4	2.44	no
+Spis_XP_022794079_1	Atg8/	GABA_type_A_receptor_associated_protein_like_2	59	2.62	2.41	no
+Spis_XP_022798701_1		uncharacterized protein LOC111336806	35	2.24	2.37	no
+Spis_XP_022795536_1	zf-RING_UBOX/zf-TRAF/	TNF_receptor_associated_factor_3	30	4.76	2.35	no
+Spis_XP_022810504_1		uncharacterized protein LOC111347537	29	74.36	2.34	no
+Spis_XP_022807892_1	eIF_4EBP/	eukaryotic_translation_initiation_factor_4E_binding_protein_2	49	2.25	2.3	no
+Spis_XP_022794390_1		uncharacterized protein LOC111333136	28	11.62	2.29	no
+Spis_XP_022810240_1		DnaJ_heat_shock_protein_family_Hsp40_member_C7	35	3.01	2.28	no
+Spis_XP_022793436_1	Thioredoxin_8/Thioredoxin_8/	nucleoredoxin	49	2.93	2.26	no
+Spis_XP_022805476_1	ANF_receptor/NCD3G/7tm_3/	GPCR-glutamate.HG1.39:like:GPRC5A/GPRC5B/GPRC5C/GPRC5D/GRM1/GRM2/GRM3/GRM4/GRM5/GRM6/GRM7/GRM8:likeclu:33	30	9.84	2.26	no
+Spis_XP_022796517_1	Ras/	RAB43_member_RAS_oncogene_family	25	11.16	2.25	no
+Spis_XP_022793161_1	zf-RING_2/	tetratricopeptide_repeat_domain_3	114	2.16	2.24	no
+Spis_XP_022804381_1	ApeC/	uncharacterized protein LOC111341669	19	13.67	2.24	no
+Spis_XP_022809109_1	CHAT/	tetratricopeptide_repeat_domain_28	19	24.05	2.24	no
+Spis_XP_022796529_1	malic/Malic_M/	malic_enzyme_3	28	6.41	2.23	no
+Spis_XP_022786466_1	AKAP7_NLS/	A_kinase_anchoring_protein_7	26	6.72	2.21	no
+Spis_XP_022786491_1	BH4/Bcl-2/	BCL2_like_2	43	2.33	2.2	no
+Spis_XP_022806069_1	IRF/	IRF.IRF1/IRF2	30	5.18	2.2	yes
+Spis_XP_022807074_1	Inhibitor_I29/Peptidase_C1/	cathepsin_L	42	12.1	2.2	no
+Spis_XP_022777895_1	TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/	G-protein-signaling modulator 2-like	21	65.62	2.19	no
+Spis_XP_022801337_1	TPR_12/TPR_12/TPR_12/TPR_8/TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/TPR_10/CHAT/	tetratricopeptide_repeat_domain_28	18	18	2.19	no
+Spis_XP_022797885_1		uncharacterized protein LOC111336116	29	1.94	2.16	no
+Spis_XP_022807111_1	MACPF/	macrophage_expressed_1	40	1.97	2.16	no
+Spis_XP_022801954_1	Ank_2/Laminin_G_3/Laminin_G_3/Fibrinogen_C/Pentaxin/TLD/F5_F8_type_C/F5_F8_type_C/Laminin_G_3/MAM/TLD/Laminin_G_3/TLD/Laminin_G_3/fn3/fn3/fn3/	Laminin.HG4.31:NA	20	10.99	2.15	no
+Spis_XP_022808595_1	Collagen/I-set/Ig_3/Ig_3/Fibrinogen_C/	Collagen.HG1.5:like:COLEC10/COLEC11/FCN1/FCN2/GLDN/MARCO/MBL2/MSR1/SCARA5/SFTPD:likeclu:2/7/9/12/13/15	27	3.33	2.15	no
+Spis13299_1	TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/CHAT/	tetratricopeptide_repeat_domain_28	18	23.38	2.14	no
+Spis_XP_022788797_1	NACHT/LRR_6/LRR_6/LRR_6/LRR_6/	NLR_family_pyrin_domain_containing_12	23	5.46	2.12	no
+Spis_XP_022804433_1	BTG/	transducer_of_ERBB2_2	67	3.01	2.12	no
+Spis_XP_022805692_1	Chromo/CBX7_C/	Chromo.HG1.26:like:CBX2/CBX4/CBX6/CBX7/CBX8:likeclu:28	26	2.62	2.11	no
+Spis_XP_022789828_1	SH2/SH2/Y_phosphatase/	Y_phosphatase.HG4.0:PTPN11/PTPN12/PTPN18/PTPN22/PTPN6	33	2.39	2.06	no
+Spis_XP_022788586_1	DNA_pol_B/zf-DNA_Pol/	DNA_polymerase_alpha_1_catalytic_subunit	41	2.51	2.05	no
+Spis22646_1	TPR_12/TPR_12/TPR_12/TPR_7/	tetratricopeptide_repeat_domain_4	16	10.53	2.04	no
+Spis_XP_022786958_1	UQ_con/	ubiquitin_conjugating_enzyme_E2_A	20	3.47	2.04	no
+Spis_XP_022779015_1	CutC/	cutC_copper_transporter	25	2.58	2.03	no
+Spis_XP_022806140_1		dentin sialophosphoprotein-like	22	7.41	2.03	no

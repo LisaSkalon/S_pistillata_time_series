@@ -1,0 +1,88 @@
+gene ID	PFAM	gene_name	total UMIs	% UMIs	median fc	tf
+Spis_XP_022793850_1		uncharacterized protein LOC111332701	1411	76.39	21.91	no
+Spis_XP_022802936_1	DUF4773/DUF4773/	uncharacterized protein LOC111340363	1265	76.76	15.59	no
+Spis_XP_022793834_1		protein RNA-directed DNA methylation 3-like	519	49.29	9.32	no
+Spis20505_1			203	65.7	8.9	no
+Spis_XP_022798553_1		uncharacterized protein LOC111336682	253	29.83	6.12	no
+Spis_XP_022787216_1	E1_DerP2_DerF2/	sterol_recognition.HG1.7:like:NPC2:likeclu:10	142	25.31	5.45	no
+Spis_XP_022806069_1	IRF/	IRF.IRF1/IRF2	121	20.9	5.45	yes
+Spis_XP_022807111_1	MACPF/	macrophage_expressed_1	206	10.17	5.36	no
+Spis_XP_022805878_1		uncharacterized protein LOC111343018	232	7.89	5.3	no
+Spis_XP_022796612_1	LBP_BPI_CETP/LBP_BPI_CETP_C/	lipopolysaccharide_binding_protein	134	4.61	4.39	no
+Spis24340_1	TPR_7/TPR_12/TPR_7/TPR_12/TPR_12/TPR_12/TPR_8/TPR_12/TPR_12/TPR_12/CHAT/	tetratricopeptide_repeat_domain_28	115	20.39	4.24	no
+Spis_XP_022794272_1	Vault_2/Vault/Vault/Vault/Vault_2/Vault/Vault_4/Vault_3/MVP_shoulder/	major_vault_protein	125	7.81	3.88	no
+Spis_XP_022784236_1	HH_signal/VWA/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Cadherin/Ig_3/Ig_3/EGF/SH2/	HH_signal.HG1.4:like:DHH/IHH/SHH:likeclu:2	102	5.98	3.59	no
+Spis_XP_022778233_1		uncharacterized protein LOC111319754	96	7.64	3.49	no
+Spis_XP_022802168_1	IRF/IRF-3/	IRF.IRF3/IRF4/IRF5/IRF6/IRF7/IRF8/IRF9	74	13.36	3.46	yes
+Spis_XP_022786839_1	DED/	uncharacterized protein LOC111327019	538	3.17	3.26	no
+Spis6626_1			60	19.05	3.21	no
+Spis_XP_022806608_1	Amnionless/	cysteine_rich_transmembrane_BMP_regulator_1	51	13.49	3.06	no
+Spis_XP_022784317_1	TPR_12/TPR_7/TPR_12/TPR_7/TPR_12/TPR_8/CHAT/	tetratricopeptide_repeat_domain_28	70	12.32	3.03	no
+Spis_XP_022781957_1	A1_Propeptide/Asp/	cathepsin_D	245	2.86	3.01	no
+Spis_XP_022793911_1		uncharacterized protein LOC111332750	54	14.21	3.01	no
+Spis_XP_022778684_1	SEFIR/	uncharacterized protein LOC111320263	94	4.16	2.97	no
+Spis_XP_022785526_1	DUF4773/	uncharacterized protein LOC111325880	136	3	2.92	no
+Spis_XP_022803680_1	RRM_1/RRM_1/	RRM.HG1.20:HNRNPAB/HNRNPD/HNRNPDL	104	2.41	2.9	no
+Spis_XP_022795880_1	RHD_DNA_bind/RHD_dimer/	RHD_Rel.NFAT5/NFATC1/NFATC2/NFATC3/NFATC4	135	3.52	2.86	yes
+Spis21300_1			52	16	2.84	no
+Spis_XP_022809897_1	TPR_12/TPR_12/CHAT/	tetratricopeptide_repeat_domain_28	69	4.35	2.82	no
+Spis_XP_022807333_1		altered inheritance of mitochondria protein 44-like	76	3.63	2.81	no
+Spis_XP_022789435_1	DSL/EGF/hEGF/hEGF/hEGF/hEGF/EGF/hEGF/hEGF/EGF/EGF/EGF/EGF/EGF/EGF_CA/EGF/EGF_CA/EGF/	DSL.HG1.0:DLL1/DLL4/JAG1/JAG2	75	10.07	2.8	no
+Spis_XP_022796636_1	LBP_BPI_CETP/LBP_BPI_CETP_C/	lipopolysaccharide_binding_protein	92	7.28	2.8	no
+Spis_XP_022792803_1	Ig_3/I-set/Ig_3/Ig_3/Ig_3/Ig_3/I-set/fn3/fn3/fn3/fn3/I-set/	fibronectin.HG11.2:DSCAM/DSCAML1	55	5.46	2.77	no
+Spis_XP_022800213_1	CD36/CD36/	CD36_molecule	46	47.42	2.72	no
+Spis_XP_022795721_1	DOCK_N/DOCK-C2/DHR-2/	dedicator_of_cytokinesis_1	59	5.32	2.71	no
+Spis_XP_022779232_1		uncharacterized protein LOC111320800 isoform X1	69	81.18	2.68	no
+Spis_XP_022788614_1	NACHT/LRR_6/LRR_6/LRR_6/LRR_6/LRR_6/LRR_6/LRR_6/	NLR_family_pyrin_domain_containing_12	81	4.58	2.66	no
+Spis22515_1			42	29.17	2.65	no
+Spis_XP_022800497_1	Astacin/	meprin_A_subunit_beta	62	2.44	2.51	no
+Spis_XP_022780513_1	Sugar_tr/MFS_1/	Sugar_tr.HG2.2:SVOP/SVOPL	54	5.55	2.5	no
+Spis_XP_022795914_1	NAAA-beta/CBAH/	N_acylsphingosine_amidohydrolase_1	47	4.94	2.49	no
+Spis_XP_022799424_1	Ig_3/ig/TIR_2/	TIR.HG1.11:like:IL1R1/IL1RAP/IL1RAPL1/IL1RAPL2/IL1RL1/IL1RL2/IL18R1/IL18RAP/SIGIRR:likeclu:9	42	10.63	2.49	no
+Spis_XP_022801965_1		uncharacterized protein LOC111339551	52	8.52	2.49	no
+Spis_XP_022793026_1	Lipase/	pancreatic_lipase_related_protein_1	39	13	2.48	no
+Spis_XP_022800134_1	I-set/I-set/Ig_3/I-set/Ig_3/I-set/I-set/I-set/I-set/I-set/Ig_3/I-set/Ig_3/Ig_3/I-set/fn3/fn3/fn3/fn3/Y_phosphatase/Y_phosphatase/	protein_tyrosine_phosphatase_receptor_type_D	66	3.61	2.48	no
+Spis_XP_022795065_1	Peptidase_C1/	cathepsin_B	335	1.79	2.44	no
+Spis_XP_022797219_1	TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/TPR_12/TPR_8/CHAT/	tetratricopeptide_repeat_domain_28	46	26.29	2.43	no
+Spis_XP_022781880_1	ANF_receptor/NCD3G/7tm_3/	GPCR-glutamate.HG1.0:CASR/GPRC6A/TAS1R1/TAS1R2/TAS1R3	44	23.04	2.42	no
+Spis_XP_022805190_1	SapA/SapB_1/SapB_2/SapB_1/SapB_2/SapB_1/SapB_2/SapA/	prosaposin	192	1.88	2.42	no
+Spis_XP_022802946_1	IRF/	IRF.IRF1/IRF2	38	15.2	2.37	yes
+Spis_XP_022810272_1	Ion_trans/Ion_trans/Ion_trans/Ion_trans/GPHH/	ion-NaKCa.HG9.3:SCN10A/SCN11A/SCN1A/SCN2A/SCN3A/SCN4A/SCN5A/SCN7A/SCN8A/SCN9A	63	4.73	2.37	no
+Spis_XP_022799884_1	7tm_1/	GPCR-rhodopsin.HG6.22:NA	37	27.01	2.36	no
+Spis_XP_022810471_1	NACHT/LRR_6/	NLR_family_pyrin_domain_containing_12	48	4.95	2.36	no
+Spis18328_1	RVT_1/	protein_tyrosine_phosphatase_non_receptor_type_12	44	6.04	2.35	no
+Spis_XP_022801064_1		uncharacterized protein LOC111338799	52	2.19	2.35	no
+Spis_XP_022792692_1		uncharacterized protein LOC111331782 isoform X1	41	6.26	2.32	no
+Spis_XP_022792466_1	fn3/	fibronectin.HG9.0:like:CHL1/CNTN1/CNTN2/CNTN3/CNTN4/CNTN5/CNTN6/L1CAM/NFASC/NRCAM:likeclu:1/3	48	3.18	2.31	no
+Spis_XP_022799423_1	Ig_3/Ig_3/ig/ig/ig/TIR_2/	TIR.HG1.11:like:IL1R1/IL1RAP/IL1RAPL1/IL1RAPL2/IL1RL1/IL1RL2/IL18R1/IL18RAP/SIGIRR:likeclu:9	31	38.27	2.31	no
+Spis10593_1	TPR_12/TPR_12/		36	17.14	2.3	no
+Spis_XP_022803526_1	Abhydro_lipase/	lipase_F_gastric_type	49	4.77	2.3	no
+Spis_XP_022779194_1		probable T4-type lysozyme 1	42	11.8	2.29	no
+Spis_XP_022785860_1		uncharacterized protein LOC111326185 isoform X2	42	6.35	2.28	no
+Spis_XP_022809957_1		uncharacterized protein LOC111346974	33	25.58	2.28	no
+Spis_XP_022802777_1	Peptidase_C1/	cathepsin_B	63	3.43	2.23	no
+Spis_XP_022780380_1	Homeodomain/OAR/	Homeodomains.like:PRD_OTP/PRD_PROP1	40	4.05	2.21	yes
+Spis_XP_022786837_1		uncharacterized protein LOC111327017	35	8.18	2.18	no
+Spis_XP_022803992_1	F-box-like/	uncharacterized protein LOC111341296 isoform X2	42	15.16	2.18	no
+Spis_XP_022778077_1	LRR_8/LRR_1/LRR_8/	platelet glycoprotein V-like	31	14.49	2.17	no
+Spis_XP_022795188_1		titin homolog	48	3.04	2.16	no
+Spis_XP_022788783_1	PDZ/PDZ/	PATJ_crumbs_cell_polarity_complex_component	33	25.19	2.13	no
+Spis_XP_022806885_1	Peptidase_C14/	uncharacterized protein LOC111343949 isoform X1	43	8.85	2.13	no
+Spis_XP_022810481_1	HEPN_DZIP3/TPR_12/	DAZ_interacting_zinc_finger_protein_3	37	4.07	2.13	no
+Spis_XP_022789179_1	DSPc/PTEN_C2/	phosphatase_and_tensin_homolog	41	3.67	2.11	no
+Spis_XP_022804680_1	Lipase/	pancreatic_lipase	38	21.97	2.1	no
+Spis_XP_022780004_1	p53-inducible11/	tumor_protein_p53_inducible_protein_11	40	4.2	2.08	no
+Spis_XP_022803552_1	Zona_pellucida/	transforming_growth_factor_beta_receptor_3	27	4.6	2.08	no
+Spis_XP_022785107_1	Pkinase_Tyr/	Pkinase.HG1.1:NA	30	9.06	2.07	no
+Spis_XP_022781537_1	DEK_C/DSPc/	slingshot_protein_phosphatase_2	56	3.43	2.06	no
+Spis_XP_022799087_1	Sortilin-Vps10/Sortilin-Vps10/Sortilin_C/PKD/PKD/	sortilin_related_VPS10_domain_containing_receptor_1	57	2.22	2.05	no
+Spis_XP_022780695_1	TMEM173/	stimulator_of_interferon_response_cGAMP_interactor_1	30	33.33	2.04	no
+Spis_XP_022785622_1	SH3_19/Myosin_head/PH/PH/MyTH4/FERM_M/	Myosin.HG1.6:MYO10	75	1.87	2.03	no
+Spis_XP_022798998_1	ANF_receptor/7tm_3/	GPCR-glutamate.HG1.0:CASR/GPRC6A/TAS1R1/TAS1R2/TAS1R3	34	9.58	2.03	no
+Spis_XP_022803635_1	Ig_3/SEA/Pkinase_Tyr/	Pkinase.HG1.1:NA	40	8.03	2.03	no
+Spis_XP_022791115_1	Lamp/	lysosomal_associated_membrane_protein_2	40	3.69	2.02	no
+Spis_XP_022794112_1	Creatinase_N/Creatinase_N_2/Peptidase_M24_C/	X_prolyl_aminopeptidase_1	32	11.72	2.02	no
+Spis23800_1	TPR_8/TPR_12/TPR_12/		29	27.1	2.01	no
+Spis_XP_022780101_1		BAH_domain_and_coiled_coil_containing_1	144	1.9	2.01	no
+Spis_XP_022789683_1	Ion_trans/	ion-NaKCa.HG28.0:NA	29	7.18	2.01	no
+Spis_XP_022793902_1		uncharacterized protein LOC111332743 isoform X3	27	29.67	2.01	no

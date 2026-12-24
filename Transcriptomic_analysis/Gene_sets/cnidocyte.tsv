@@ -1,0 +1,69 @@
+gene ID	PFAM	gene_name	total UMIs	% UMIs	median fc	tf
+Spis_XP_022797422_1		formin-like protein 5	248	52.1	23.16	no
+Spis_XP_022789499_1		uncharacterized protein LOC111329156 isoform X1	257	62.84	14.51	no
+Spis_XP_022795719_1		protein starmaker-like	197	41.3	11.34	no
+Spis_XP_022787371_1	Collagen/	Collagen.HG10.0:NA	157	50.81	10.15	no
+Spis18343_1	Collagen/Collagen/Collagen/Collagen/		138	58.23	9.99	no
+Spis_XP_022789491_1		LOW QUALITY PROTEIN: uncharacterized protein LOC111329145	132	44.3	8.52	no
+Spis_XP_022799416_1	Collagen/	Collagen.HG10.4:NA	133	26.65	8.21	no
+Spis_XP_022797425_1		leucine-rich repeat extensin-like protein 3	66	54.55	7.74	no
+Spis_XP_022794104_1		phosphopantothenoylcysteine decarboxylase subunit VHS3-like isoform X2	132	56.65	7.52	no
+Spis_XP_022807225_1	Collagen/Collagen/	Collagen.HG20.0:NA	88	29.14	6.18	no
+Spis_XP_022789489_1		uncharacterized protein LOC111329142	101	51.01	6.14	no
+Spis_XP_022797403_1		leucine-rich repeat extensin-like protein 3	61	54.95	5.52	no
+Spis_XP_022789498_1		spidroin-1-like isoform X2	58	42.03	5.51	no
+Spis_XP_022808404_1		cysteine-rich and transmembrane domain-containing protein 1-like	49	44.55	5.33	no
+Spis_XP_022786325_1	FKBP_C/	FKBP_prolyl_isomerase_14	59	40.69	4.96	no
+Spis_XP_022779066_1	MACPF/	DELTA-alicitoxin-Pse2b-like	225	47.17	4.48	no
+Spis_XP_022802613_1		uncharacterized protein LOC111340095	42	12.21	4.34	no
+Spis_XP_022806650_1	Collagen/Collagen/Gal_Lectin/	Collagen.HG11.2:NA	30	40	4.11	no
+Spis_XP_022779932_1		uncharacterized protein LOC111321350	41	33.61	4	no
+Spis_XP_022799605_1	ShK/Lectin_C/Lectin_C/Laminin_G_3/GLEYA/PA14/Laminin_G_3/EGF/WSC/PLAT/	Lectin_C.HG5.11:like:DGCR2:likeclu:1	31	9.6	3.83	no
+Spis_XP_022796493_1		skin secretory protein xP2-like	34	27.87	3.81	no
+Spis_XP_022789521_1		uncharacterized protein LOC111329177	29	51.79	3.55	no
+Spis18344_1	Collagen/Collagen/		27	42.19	3.27	no
+Spis_XP_022793141_1	HRM/GAIN/GPS/	adhesion_G_protein_coupled_receptor_B1	30	13.89	3.26	no
+Spis_XP_022803624_1		wiskott-Aldrich syndrome protein family member 2-like isoform X2	26	56.52	3.23	no
+Spis_XP_022806671_1	Collagen/Collagen/Gal_Lectin/	Collagen.HG11.1:NA	21	41.18	3.22	no
+Spis_XP_022804287_1	Collagen/	Collagen.HG10.2:NA	36	41.38	3.16	no
+Spis_XP_022788575_1		aspartate, glycine, lysine and serine-rich protein-like	31	39.24	2.96	no
+Spis_XP_022798988_1		protein TsetseEP-like	24	15.38	2.86	no
+Spis_XP_022803637_1		proline-rich protein 36-like	22	50	2.86	no
+Spis_XP_022805384_1	EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/	von_Willebrand_factor_A_domain_containing_2	28	4.35	2.78	no
+Spis_XP_022791088_1	TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/Fibrinogen_C/TSP_1/TSP_1/hEGF/hEGF/Kunitz_BPTI/Laminin_G_3/PLAT/Kunitz_BPTI/	Laminin.HG4.10:NA	28	4.51	2.67	no
+Spis_XP_022797817_1		flocculation protein FLO11-like	28	36.36	2.61	no
+Spis_XP_022799980_1	EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/EGF/Laminin_G_3/	Laminin.HG4.5:NA	15	10.34	2.56	no
+Spis_XP_022787040_1	Collagen/	cuticle collagen 34-like	16	39.02	2.53	no
+Spis_XP_022802502_1	Otopetrin/Otopetrin/	otopetrin_3	13	5.75	2.52	no
+Spis_XP_022804270_1	Collagen/	Collagen.HG10.2:NA	15	42.86	2.47	no
+Spis_XP_022803627_1		uncharacterized protein LOC111340966	19	32.76	2.45	no
+Spis_XP_022794246_1	FKBP_C/EF-hand_7/	FKBP_prolyl_isomerase_14	21	2.63	2.42	no
+Spis_XP_022800114_1	Lectin_C/	aggrecan	13	15.29	2.4	no
+Spis_XP_022780753_1	ILEI/ILEI/ILEI/	cell_migration_inducing_hyaluronidase_1	13	4.26	2.39	no
+Spis_XP_022789525_1		keratin-associated protein 10-6-like	16	47.06	2.39	no
+Spis_XP_022798678_1	Peptidase_M1_N/Peptidase_M1/ERAP1_C/	endoplasmic_reticulum_aminopeptidase_1	10	5.99	2.39	no
+Spis_XP_022784043_1	WSC/WSC/	kringle_containing_transmembrane_protein_1	16	19.75	2.35	no
+Spis_XP_022808147_1	SEA/SEA/GON/	uncharacterized protein LOC111345135 isoform X1	26	14.36	2.35	no
+Spis_XP_022807675_1	ShK/ShK/	basic proline-rich protein-like	10	32.26	2.32	no
+Spis_XP_022801930_1	GAIN/GPS/	adhesion_G_protein_coupled_receptor_B3	13	12.62	2.29	no
+Spis_XP_022805488_1	S8_pro-domain/Peptidase_S8/P_proprotein/	furin_paired_basic_amino_acid_cleaving_enzyme	18	30	2.27	no
+Spis_XP_022785805_1	EF-hand_7/EF-hand_7/EF-hand_7/	reticulocalbin_1	15	22.39	2.25	no
+Spis_XP_022798655_1		uncharacterized protein LOC111336759 isoform X2	13	26	2.23	no
+Spis_XP_022782970_1		proline-rich protein 36-like	12	12.12	2.2	no
+Spis_XP_022783752_1	CAP/ShK/ShK/CAP/	cysteine_rich_secretory_protein_3	14	22.22	2.2	no
+Spis_XP_022796494_1		uncharacterized protein LOC111334949	10	3.69	2.19	no
+Spis16742_1			13	15.29	2.16	no
+Spis_XP_022807233_1	EGF/Lipoxygenase/	arachidonate_5_lipoxygenase	14	1.29	2.16	no
+Spis_XP_022798609_1	PAN_4/Glyco_hydr_116N/PAN_4/DUF608/	uncharacterized protein LOC111336726	13	13.83	2.15	no
+Spis_XP_022780819_1	Laminin_G_3/	Laminin.HG4.3:NA	10	15.15	2.13	no
+Spis_XP_022796188_1	VWA/TSP_1/F5_F8_type_C/	collagen_type_XXII_alpha_1_chain	11	11.83	2.13	no
+Spis_XP_022797792_1	TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/TSP_1/VWA/TSP_1/VWA/VWA/Laminin_G_3/PA14/GON/	Laminin.HG4.9:NA	26	6.5	2.12	no
+Spis_XP_022783894_1		uncharacterized protein LOC111324563	9	19.15	2.09	no
+Spis_XP_022797070_1		uncharacterized protein LOC111335441	43	15.25	2.07	no
+Spis_XP_022783895_1	Gal_Lectin/Gal_Lectin/Gal_Lectin/Gal_Lectin/	adhesion_G_protein_coupled_receptor_L3	9	24.32	2.06	no
+Spis_XP_022805022_1	Thioredoxin/	protein_disulfide_isomerase_family_A_member_3	8	21.62	2.06	no
+Spis_XP_022807057_1		dentin sialophosphoprotein-like	15	51.72	2.05	no
+Spis_XP_022779720_1	Vitellogenin_N/DUF1943/DUF1944/VWD/	apolipoprotein_B	94	0.26	2.03	no
+Spis_XP_022796800_1	Pep_M12B_propep/Reprolysin/ADAM_CR_2/TSP_1/TSP1_ADAMTS/TSP1_ADAMTS/TSP1_ADAMTS/CUB/CUB/	ADAM_metallopeptidase_with_thrombospondin_type_1_motif_16	9	5.88	2.03	no
+Spis_XP_022789514_1		keratin-associated protein 5-4-like	17	42.5	2.02	no
+Spis_XP_022793252_1		uncharacterized protein LOC111332217	10	12.35	2	no

@@ -1,0 +1,458 @@
+gene ID	PFAM	gene_name	total UMIs	% UMIs	median fc	tf
+Spis_XP_022799427_1	Tubulin/Tubulin_C/	tubulin_alpha_1a	1284	74.01	125.43	no
+Spis_XP_022801783_1	Tubulin/Tubulin_C/	tubulin_beta_4B_class_IVb	232	27.17	27.11	no
+Spis_XP_022806608_1	Amnionless/	cysteine_rich_transmembrane_BMP_regulator_1	194	51.32	26.24	no
+Spis_XP_022803401_1	Linker_histone/	LinkerHistone.HG1.13:like:HP1BP3/SHPRH:likeclu:12/15	215	72.64	23.04	no
+Spis_XP_022781901_1		skeletal aspartic acid-rich protein 1-like	151	70.23	19.82	no
+Spis_XP_022789587_1	CSD/	CSD.YBX1/YBX2/YBX3	157	6.78	14.73	yes
+Spis_XP_022798226_1	Histone/Histone_H2A_C/	Histone.HG3.1:like:SOS1/SOS2:likeclu:0	127	10.17	14.41	no
+Spis_XP_022793819_1	Ammonium_transp/	putative ammonium transporter 1	105	52.5	13.38	no
+Spis_XP_022779498_1	Tubulin/Tubulin_C/	tubulin_beta_4B_class_IVb	52	12.62	10.84	no
+Spis_XP_022785770_1	Stathmin/Stathmin/Stathmin/Stathmin/	stathmin_4	58	81.69	10.57	no
+Spis_XP_022786435_1	Cytochrom_C/	cytochrome_c_somatic	113	3.12	10.23	no
+Spis_XP_022802565_1	EGF_CA/EGF_CA/	fibulin_5	82	52.23	9.13	no
+Spis_XP_022802314_1	Tubulin/Tubulin_C/	tubulin_alpha_1a	70	4.33	8.25	no
+Spis_XP_022792016_1	CH/CH/CH/CH/	plastin_3	50	28.41	8.11	no
+Spis_XP_022795211_1	CKS/	CDC28_protein_kinase_regulatory_subunit_1B	50	44.25	7.24	no
+Spis_XP_022801025_1	bZIP_2/	bZIP.Unclassified	34	94.44	6.82	yes
+Spis_XP_022800123_1	Cation_ATPase_N/E1-E2_ATPase/Cation_ATPase/Hydrolase/Cation_ATPase_C/	PMCA.HG1.2:AC010616/ATP12A/ATP1A1/ATP1A2/ATP1A3/ATP1A4/ATP4A	60	3.59	6.72	no
+Spis3407_1			41	47.13	6.58	no
+Spis_XP_022780033_1	Actin/	actin_beta	32	18.71	6.38	no
+Spis_XP_022792307_1	HSF_DNA-bind/	HSF.like:HSF5	30	40.54	6.23	yes
+Spis_XP_022795166_1	CENP-F_N/	centromere_protein_F	43	33.86	6.05	no
+Spis_XP_022793224_1		spindle pole body component 110-like	45	54.22	5.8	no
+Spis_XP_022796077_1	ANF_receptor/Pkinase_Tyr/HNOBA/Guanylate_cyc/	ANF_receptor.HG3.10:like:GUCY2D/GUCY2F/NPR1/NPR2/NPR3:likeclu:1/7	27	18	5.66	no
+Spis_XP_022788912_1	DHC_N1/DHC_N2/AAA_6/Dynein_AAA_lid/AAA_7/AAA_lid_1/AAA_8/MT/AAA_9/Dynein_heavy/AAA_lid_11/Dynein_C/	dynein_axonemal_heavy_chain_8	25	11.52	5.6	no
+Spis_XP_022803513_1		uncharacterized protein LOC111340862 isoform X1	31	59.62	5.58	no
+Spis_XP_022787402_1	LBR_tudor/ERG4_ERG24/	sterol_reductase.HG1.2:DHCR7/LBR/TM7SF2	33	22.15	5.56	no
+Spis_XP_022781023_1	TPX2_importin/TPX2/	TPX2_microtubule_nucleation_factor	38	15.77	5.55	no
+Spis_XP_022788664_1	MORN/MORN/MORN/MORN/MORN/MORN/MORN/	radial_spoke_head_component_1	25	42.37	5.54	no
+Spis_XP_022791075_1	KIAA1430/	CFAP97_domain_containing_1	26	5.75	5.49	no
+Spis_XP_022780162_1	UbiA/	UbiA_prenyltransferase_domain_containing_1	43	5.36	5.47	no
+Spis_XP_022803369_1		glutamic acid-rich protein-like	33	13.64	5.45	no
+Spis_XP_022804280_1	RRM_1/RRM_1/RRM_1/RRM_1/PABP/	RRM.HG4.13:PABPC1/PABPC1L/PABPC1L2A/PABPC1L2B/PABPC3/PABPC4/PABPC4L/PABPC5	126	1.27	5.43	no
+Spis_XP_022792524_1	Profilin/	profilin-2-like	29	85.29	5.35	no
+Spis_XP_022795834_1	HATPase_c/DNA_gyraseB/Toprim/TOPRIM_C/DNA_topoisoIV/	DNA_topoisomerase_II_alpha	38	5.82	5.33	no
+Spis_XP_022786017_1	HLH/	HLH.like:CCDC169/SOHLH1/SOHLH2	27	10.15	5.32	yes
+Spis_XP_022781599_1		uncharacterized protein LOC111322706	28	59.57	5.24	no
+Spis_XP_022791903_1	Na_Ca_ex/Na_Ca_ex/	ion-exch-NaCa.HG1.4:like:SLC24A1/SLC24A2/SLC24A3/SLC24A4/SLC24A5:likeclu:0/2/5	28	4.64	5.22	no
+Spis_XP_022790497_1	UCR_hinge/	ubiquinol_cytochrome_c_reductase_hinge_protein	23	7.17	5.2	no
+Spis_XP_022792786_1	HAP2-GCS1/	hapless 2-like	27	58.7	5.19	no
+Spis_XP_022798479_1	Pkinase/	Pkinase.HG54.2:like:CDK2/CDK3:likeclu:6	33	30.84	5.16	no
+Spis_XP_022803408_1	zf-UBP/UCH/	ubiquitin_specific_peptidase_3	24	5.19	4.87	no
+Spis_XP_022805514_1	UCH/Ank_2/	ubiquitin_specific_peptidase_15	24	9.64	4.85	no
+Spis_XP_022801819_1		beta-taxilin-like	23	15.54	4.75	no
+Spis_XP_022797563_1	EGF_CA/EGF_CA/	cysteine_rich_with_EGF_like_domains_2	24	14.72	4.7	no
+Spis_XP_022780268_1	Meiosis_expr/	meiosis_spermiogenesis_associated_1	25	3.92	4.53	no
+Spis_XP_022779481_1		uncharacterized protein LOC111320992	21	45.65	4.49	no
+Spis_XP_022792534_1	ATP-synt_G/	ATP_synthase_membrane_subunit_g	23	3.4	4.48	no
+Spis_XP_022785402_1	EF-hand_7/EF-hand_7/EF-hand_7/EF-hand_7/	calmodulin_3	30	1.32	4.45	no
+Spis_XP_022805603_1	SOCS_box/	LOW QUALITY PROTEIN: uncharacterized protein LOC111342755, partial	21	9.91	4.38	no
+Spis_XP_022800027_1	Ribonuclease_T2/	ribonuclease_T2	34	2.76	4.36	no
+Spis_XP_022800894_1		uncharacterized protein LOC111338639	26	2.22	4.35	no
+Spis_XP_022785351_1		pituitary tumor-transforming gene 1 protein-interacting protein-like isoform X1	21	21.43	4.33	no
+Spis_XP_022779909_1	fn3/F5_F8_type_C/REJ/GPS/PLAT/PKD_channel/	fibronectin.HG24.1:NA	20	8.81	4.3	no
+Spis_XP_022790243_1		uncharacterized protein LOC111329744 isoform X2	19	8.56	4.28	no
+Spis_XP_022810485_1	Ubiq-Cytc-red_N/UCR_TM/Rieske/	Rieske.HG3.1:UQCRFS1	23	3.42	4.25	no
+Spis_XP_022791212_1		uncharacterized protein LOC111330597	23	19.01	4.2	no
+Spis_XP_022782636_1	ATP-synt_C/	ATP_synthase_membrane_subunit_c_locus_2	24	1.76	4.19	no
+Spis_XP_022788208_1		uncharacterized protein LOC111328099	25	83.33	4.17	no
+Spis_XP_022789425_1		polo_like_kinase_4	19	79.17	4.17	no
+Spis_XP_022791435_1	AAA/	IQ_motif_containing_with_AAA_domain_1	27	2.05	4.13	no
+Spis_XP_022801281_1	Histone/	H2B_clustered_histone_18	17	80.95	4.08	no
+Spis_XP_022787316_1		uncharacterized protein LOC111327408 isoform X2	19	22.89	4.07	no
+Spis_XP_022782075_1	CENP-T_C/	H4_clustered_histone_1	23	7.01	3.99	no
+Spis_XP_022802092_1	COX5B/	cytochrome_c_oxidase_subunit_5B	21	2.27	3.99	no
+Spis_XP_022780522_1	PAZ/Piwi/	Piwi.HG2.2:PIWIL1/PIWIL3/PIWIL4	30	2.24	3.98	no
+Spis_XP_022785627_1	ATP-synt_ab_N/ATP-synt_ab/	ATP_synthase_F1_subunit_beta	41	1.5	3.98	no
+Spis_XP_022788313_1	Myb_DNA-binding/	Myb.like:NCOR1/NCOR2	23	19.49	3.96	yes
+Spis_XP_022792220_1	INCENP_ARK-bind/	inner_centromere_protein	18	8.74	3.93	no
+Spis_XP_022798859_1	Tektin/	tektin_2	18	5.92	3.93	no
+Spis_XP_022803823_1	Ribosomal_S13_N/Ribosomal_S15/	ribosomal_protein_S13	37	0.84	3.93	no
+Spis_XP_022782350_1	Exo70/	exocyst_complex_component_7	19	3.61	3.87	no
+Spis6782_1	Dynein_light/	dynein_light_chain_LC8_type_2	19	4.45	3.86	no
+Spis_XP_022792747_1	NOG1_N/NOG1/NOGCT/	GTP_binding_protein_4	25	1.52	3.78	no
+Spis_XP_022796439_1		uncharacterized protein LOC111334888	22	29.33	3.78	no
+Spis_XP_022799046_1	HH_signal/Hint/	HH_signal.HG1.2:DHH/IHH/SHH	15	4.9	3.78	no
+Spis_XP_022801449_1	Homeodomain/	Homeodomains.unclass	19	45.24	3.78	yes
+Spis_XP_022803007_1	Robl_LC7/	dynein_light_chain_roadblock_type_2	17	3.79	3.77	no
+Spis_XP_022808498_1	SH3_1/	NCK_interacting_protein_with_SH3_domain	14	5.38	3.77	no
+Spis_XP_022786765_1		uncharacterized protein LOC111326947	16	9.3	3.75	no
+Spis_XP_022792131_1		uncharacterized protein LOC111331311	17	34.69	3.75	no
+Spis_XP_022792538_1	Ion_trans/	ion-NaKCa.HG6.1:CATSPER3	16	10.53	3.69	no
+Spis_XP_022795622_1	NUSAP/	nucleolar_and_spindle_associated_protein_1	22	16.92	3.69	no
+Spis_XP_022797896_1	COX7C/	cytochrome_c_oxidase_subunit_7C	18	1.87	3.69	no
+Spis_XP_022804233_1	LRR_8/	slit_guidance_ligand_2	16	41.03	3.69	no
+Spis_XP_022807988_1	DUF4698/	coiled_coil_domain_containing_60	17	10.97	3.68	no
+Spis_XP_022784643_1		centrosomal_protein_83	19	2.68	3.65	no
+Spis_XP_022786621_1	Pkinase/POLO_box/POLO_box/	Pkinase.HG62.4:like:PLK1:likeclu:5	19	23.75	3.65	no
+Spis_XP_022788272_1	Pkinase/	Pkinase.HG183.2:NEK2	21	44.68	3.64	no
+Spis_XP_022794566_1	COX6B/	cytochrome_c_oxidase_subunit_6B1	22	1.65	3.63	no
+Spis_XP_022802683_1	DUF4505/	chromosome_8_open_reading_frame_82	15	13.64	3.62	no
+Spis_XP_022798375_1	BTB/BACK/TLD/	BTB.HG4.14:like:BTBD19:likeclu:15	19	1.91	3.61	no
+Spis_XP_022804573_1	Ax_dynein_light/	dynein_axonemal_light_intermediate_chain_1	18	4.49	3.6	no
+Spis_XP_022786770_1	Mito_fiss_reg/	mitochondrial_fission_regulator_2	19	46.34	3.58	no
+Spis_XP_022803342_1	Shugoshin_C/	shugoshin_1	15	9.68	3.55	no
+Spis_XP_022807051_1	HEPN_DZIP3/NACHT/LRR_6/LRR_6/LRR_6/LRR_6/LRR_6/	NLR_family_pyrin_domain_containing_12	27	1.16	3.55	no
+Spis_XP_022802991_1	fn3_4/	activating_transcription_factor_7_interacting_protein	15	5.79	3.53	no
+Spis_XP_022785290_1	Sec61_beta/	SEC61_translocon_subunit_beta	23	1.19	3.52	no
+Spis_XP_022794466_1	Usp/	uncharacterized protein LOC111333195	23	1.09	3.52	no
+Spis_XP_022797784_1	FHA/PP1_bind/	marker_of_proliferation_Ki_67	17	7	3.51	no
+Spis_XP_022789429_1	Pkinase/	Pkinase.HG38.0:like:AL355916/PRKCD/PRKCE/PRKCH/PRKCQ:likeclu:1/2	13	30.95	3.49	no
+Spis_XP_022777838_1	Cofilin_ADF/	cofilin_2	16	29.09	3.47	no
+Spis_XP_022797764_1		proliferation marker protein Ki-67-like	18	8.49	3.47	no
+Spis_XP_022800301_1		uncharacterized protein LOC111338136	19	35.85	3.43	no
+Spis_XP_022802585_1	Ion_trans/	ion-NaKCa.HG6.6:CATSPER2	15	16.85	3.43	no
+Spis_XP_022796528_1	NDUFA12/	NADH_ubiquinone_oxidoreductase_subunit_A12	13	4.59	3.42	no
+Spis_XP_022786149_1		uncharacterized protein LOC111326418	15	5.84	3.38	no
+Spis_XP_022806803_1	EF-hand_7/EF-hand_7/	centrin_3	15	7.77	3.38	no
+Spis_XP_022783794_1	TROVE/TROVE/	TROVE.HG1.1:NA	16	3.08	3.36	no
+Spis_XP_022787150_1	CSN8_PSD8_EIF3K/	proteasome_26S_subunit_non_ATPase_8	14	2.43	3.33	no
+Spis_XP_022782870_1	cNMP_binding/Ion_trans/cNMP_binding/Ion_trans/cNMP_binding/	ion-NaKCa.HG11.4:like:CNGA1/CNGA2/CNGA3/CNGA4:likeclu:5	14	9.4	3.32	no
+Spis_XP_022797560_1	Linker_histone/	LinkerHistone.HG1.0:like:HP1BP3/SHPRH:likeclu:12/15	43	63.24	3.32	no
+Spis_XP_022790385_1		cilia_and_flagella_associated_protein_126	14	3.33	3.31	no
+Spis_XP_022783408_1	Cyt-b5/	cytochrome_b5_domain_containing_1	11	8.03	3.28	no
+Spis_XP_022785565_1	Lebercilin/	lebercilin_LCA5	16	2.43	3.26	no
+Spis_XP_022791734_1	adh_short_C2/	sterol_dehydrogenase.HG1.19:DHRS2/DHRS4/DHRS4L2	14	2.46	3.24	no
+Spis_XP_022782721_1	TPH/	coiled_coil_domain_containing_173	14	2.1	3.23	no
+Spis_XP_022804108_1		paramyosin-like	13	20.97	3.23	no
+Spis_XP_022790365_1	PEN-2/	presenilin_enhancer_gamma_secretase_subunit	17	3.17	3.2	no
+Spis_XP_022781431_1	Snf7/	charged_multivesicular_body_protein_2A	19	1.6	3.19	no
+Spis_XP_022782638_1	zf-C2H2/	zf-C2H2.like:MTF1/ZNF70/ZNF76/ZNF143/ZNF408/ZNF410/ZNF697/ZNF865	12	2.91	3.18	yes
+Spis_XP_022795472_1	Histone/	H3.3_histone_B	57	0.72	3.18	no
+Spis_XP_022790522_1	SRP_TPR_like/TPR_6/TPR_4/SRP72/	signal_recognition_particle_72	21	2.77	3.16	no
+Spis_XP_022782041_1	Radial_spoke_3/	radial_spoke_head_3	21	3.65	3.15	no
+Spis_XP_022801936_1	DUF4515/	basal_body_orientation_factor_1	14	2.52	3.15	no
+Spis_XP_022781905_1	Oxidored_q6/	NADH_ubiquinone_oxidoreductase_core_subunit_S7	16	2.16	3.14	no
+Spis_XP_022783358_1	ETC_C1_NDUFA5/	NADH_ubiquinone_oxidoreductase_subunit_A5	16	2.79	3.14	no
+Spis_XP_022781899_1	Cyclin_N/Cyclin_C/	cyclin_B2	15	17.65	3.13	no
+Spis_XP_022789406_1	Pkinase/	Pkinase.HG38.0:like:AL355916/PRKCD/PRKCE/PRKCH/PRKCQ:likeclu:1/2	11	22.92	3.13	no
+Spis_XP_022789643_1	Pkinase/	Pkinase.HG152.0:TTK	12	8.05	3.13	no
+Spis_XP_022795212_1	CKS/	CDC28_protein_kinase_regulatory_subunit_1B	11	61.11	3.13	no
+Spis_XP_022807112_1		uncharacterized protein LOC111344164	11	15.94	3.13	no
+Spis_XP_022797139_1	TPR_8/TPR_8/	tetratricopeptide_repeat_domain_29	11	2.9	3.12	no
+Spis_XP_022788564_1		akirin_2	16	3.18	3.11	no
+Spis_XP_022798056_1	COX4/	cytochrome_c_oxidase_subunit_4I2	13	1.52	3.1	no
+Spis_XP_022780420_1	WD40/	dynein_axonemal_intermediate_chain_1	14	2.07	3.09	no
+Spis_XP_022799338_1	Yos1/	novel_transcript	13	5.75	3.07	no
+Spis_XP_022782786_1	zf-RING_5/	cyclin_B1_interacting_protein_1	11	9.09	3.06	no
+Spis_XP_022790538_1		outer_dense_fiber_of_sperm_tails_2	12	10.81	3.06	no
+Spis_XP_022791765_1	UQ_con/	ubiquitin_conjugating_enzyme_E2_C	13	17.57	3.06	no
+Spis_XP_022800594_1		transmembrane_protein_163	11	3.42	3.06	no
+Spis_XP_022808074_1	Myb_DNA-binding/Myb_DNA-binding/Myb_DNA-binding/Cmyb_C/	Myb.MYB/MYBL1/MYBL2	12	2.55	3.06	yes
+Spis_XP_022786773_1		armadillo_repeat_containing_1	21	1.4	3.05	no
+Spis_XP_022782518_1	pKID/bZIP_1/	bZIP.ATF1/CREB1/CREM	19	1.52	3.04	yes
+Spis_XP_022783922_1	Atg8/	GABA_type_A_receptor_associated_protein	14	1.59	3.04	no
+Spis_XP_022794275_1	SET/	SET.HG2.0:KMT5A	14	7.22	3.04	no
+Spis_XP_022782542_1	EF-hand_7/	myosin_light_chain_1	11	14.86	3.02	no
+Spis_XP_022786096_1	PKD_channel/Fer4_24/	ion-NaKCa.HG2.2:PKD2/PKD2L1/PKD2L2	30	0.35	3.02	no
+Spis_XP_022786655_1	Pkinase/	Pkinase.HG23.0:PBK	10	17.24	3.02	no
+Spis_XP_022779590_1		centrosomal_protein_89	14	2.65	3.01	no
+Spis_XP_022787341_1	KH_1/KH_1/KH_1/KH_1/	KH.HG7.0:IGF2BP1/IGF2BP2/IGF2BP3	15	3.41	3.01	no
+Spis_XP_022795343_1		centrosomal_protein_135	13	5.18	3	no
+Spis_XP_022789629_1	EF-hand_5/EF-hand_7/EF-hand_7/	calumenin	12	1.44	2.99	no
+Spis_XP_022800241_1		centromere_protein_F	17	5.69	2.98	no
+Spis_XP_022779130_1	Na_K-ATPase/	ATPase_Na_K_transporting_subunit_beta_1	20	0.79	2.97	no
+Spis_XP_022780810_1	WD40/WD40/WD40/WD40/WD40/	serine_threonine_kinase_receptor_associated_protein	13	1.95	2.97	no
+Spis2972_1			12	2.82	2.96	no
+Spis_XP_022784518_1	Peptidase_M16/Peptidase_M16_C/	peptidase_mitochondrial_processing_subunit_beta	17	1.81	2.96	no
+Spis_XP_022777472_1	BAF/	BAF_nuclear_assembly_factor_1	12	4	2.95	no
+Spis_XP_022781549_1	Fer4_7/	NADH_ubiquinone_oxidoreductase_core_subunit_S8	12	2.64	2.95	no
+Spis_XP_022794278_1	NYD-SP28/NYD-SP28_assoc/	coiled_coil_domain_containing_65	10	3.64	2.95	no
+Spis_XP_022784530_1	DUF4490/	chromosome_9_open_reading_frame_116	11	2.8	2.93	no
+Spis_XP_022780769_1	Mt_ATP-synt_B/	ATP_synthase_peripheral_stalk_membrane_subunit_b	16	1.27	2.92	no
+Spis_XP_022792726_1	LRR_8/	leucine-rich repeat-containing protein 27-like isoform X2	17	4.82	2.92	no
+Spis_XP_022785089_1	DUF4201/	coiled_coil_domain_containing_113	9	3.25	2.89	no
+Spis_XP_022782253_1	ParcG/	parkin_coregulated	14	2.88	2.88	no
+Spis_XP_022788018_1		uncharacterized protein LOC111327953	11	40.74	2.87	no
+Spis_XP_022788752_1	RhoGAP/	Rac_GTPase_activating_protein_1	17	3.41	2.87	no
+Spis_XP_022805336_1	YL1_C/	INO80_complex_subunit_C	9	4.86	2.87	no
+Spis_XP_022790193_1	MATH/UCH/USP7_ICP0_bdg/USP7_C2/	ubiquitin_specific_peptidase_7	19	1.59	2.86	no
+Spis_XP_022801236_1	Kinesin/	centromere_protein_E	17	2.49	2.84	no
+Spis_XP_022783746_1	MAP65_ASE1/	protein_regulator_of_cytokinesis_1	13	7.78	2.83	no
+Spis_XP_022803540_1	Bcl-2/	BCL2_like_1	25	0.71	2.83	no
+Spis_XP_022796037_1	SUI1/	eukaryotic_translation_initiation_factor_1	16	0.77	2.82	no
+Spis_XP_022801972_1	MFS_1_like/	major_facilitator_superfamily_domain_containing_6	12	27.91	2.81	no
+Spis_XP_022803290_1	UPF0183/	chromosome_16_open_reading_frame_70	12	9.52	2.81	no
+Spis_XP_022788276_1	DUF5524/	chromosome_7_open_reading_frame_57	10	3.06	2.8	no
+Spis_XP_022790488_1	Methyltransf_31/	arsenite_methyltransferase	13	1.43	2.8	no
+Spis_XP_022792368_1	Enkurin/	enkurin_TRPC_channel_interacting_protein	12	2.37	2.79	no
+Spis_XP_022801845_1	Acyl-CoA_dh_N/Acyl-CoA_dh_M/Acyl-CoA_dh_1/	acyl_CoA_dehydrogenase_medium_chain	13	1.28	2.79	no
+Spis_XP_022779228_1		uncharacterized protein LOC111320796 isoform X1	11	32.35	2.77	no
+Spis_XP_022796382_1	MRNIP/OSCP/	ATP_synthase_peripheral_stalk_subunit_OSCP	13	2.23	2.77	no
+Spis_XP_022799543_1	F-box-like/	uncharacterized protein LOC111337493	9	8.26	2.77	no
+Spis_XP_022805126_1	zf-CCHC_3/	zinc_finger_CCHC_type_containing_10	13	7.3	2.77	no
+Spis_XP_022791494_1	p450/	CYP.HG2.0:CYP3A4/CYP3A43/CYP3A5/CYP3A7/TBXAS1	12	4.2	2.76	no
+Spis_XP_022798133_1	GKAP/	GKAP.HG1.1:DLGAP5	13	9.92	2.76	no
+Spis_XP_022792022_1	DUF5521/	RPA1_related_single_stranded_DNA_binding_protein_X_linked	12	6.09	2.75	no
+Spis_XP_022793074_1	PMI_typeI/	mannose_phosphate_isomerase	23	0.72	2.75	no
+Spis_XP_022792737_1	HEAT_2/	HEAT_repeat_containing_4	10	3.39	2.74	no
+Spis_XP_022779661_1	ABC_membrane/ABC_tran/	ATP_binding_cassette_subfamily_B_member_9	9	23.08	2.73	no
+Spis_XP_022784216_1	STPPase_N/Metallophos/	protein_phosphatase_1_catalytic_subunit_gamma	8	3.79	2.73	no
+Spis_XP_022788016_1		uncharacterized protein LOC111327951	9	36	2.73	no
+Spis_XP_022792192_1		IQ_motif_and_ubiquitin_domain_containing	10	2.16	2.73	no
+Spis_XP_022799121_1	FAP206/	cilia_and_flagella_associated_protein_206	8	5.48	2.73	no
+Spis_XP_022802996_1		death_effector_domain_containing	13	1.67	2.71	no
+Spis_XP_022802449_1	RhoGAP/	Rho_GTPase_activating_protein_11A	10	5.59	2.7	no
+Spis_XP_022792059_1	HTH_Tnp_Tc5/	nucleolar_protein_4	10	1.25	2.68	no
+Spis_XP_022804964_1	F-box-like/LRR_1/	F_box_and_leucine_rich_repeat_protein_12	12	6.38	2.68	no
+Spis_XP_022806626_1	FAM184/	family_with_sequence_similarity_184_member_A	14	1.83	2.68	no
+Spis_XP_022807573_1	ETC_C1_NDUFA4/	NADH_ubiquinone_oxidoreductase_subunit_S4	11	3.07	2.68	no
+Spis_XP_022790356_1	ATP-synt_F6/	ATP_synthase_peripheral_stalk_subunit_F6	11	1.26	2.67	no
+Spis_XP_022802797_1		uncharacterized protein LOC111340245	18	1.92	2.67	no
+Spis_XP_022785918_1	zf-C3HC4_2/RAWUL/	BMI1_proto_oncogene_polycomb_ring_finger	9	6.25	2.66	no
+Spis_XP_022780195_1	SHIPPO-rpt/SHIPPO-rpt/	protein STPG3-like	9	3.06	2.65	no
+Spis_XP_022809592_1	Spc24/	SPC24_component_of_NDC80_kinetochore_complex	9	4.04	2.65	no
+Spis_XP_022794186_1	Sel1/	uncharacterized protein LOC111332961	9	2.31	2.64	no
+Spis13090_1	RVT_1/		8	19.51	2.63	no
+Spis_XP_022805312_1	TFIID-18kDa/	SPT3_homolog_SAGA_and_STAGA_complex_component	11	1.12	2.63	no
+Spis_XP_022780719_1	WD40/WD40/WD40/WD40/WD40/WD40/WD40/	receptor_for_activated_C_kinase_1	28	0.51	2.6	no
+Spis_XP_022782210_1	HSP20/	heat_shock_protein_family_B_small_member_1	10	1.21	2.6	no
+Spis_XP_022782483_1	Spc7/Knl1_RWD_C/	uncharacterized protein LOC111323416	11	2.4	2.6	no
+Spis_XP_022779203_1	WW/	centrosomal_protein_164	11	1.17	2.59	no
+Spis_XP_022780743_1	CH/GAS2/	growth_arrest_specific_2	13	1.41	2.59	no
+Spis_XP_022784404_1	G-patch/DUF4187/	G_patch_domain_containing_11	9	1.68	2.59	no
+Spis_XP_022809997_1	Skp1_POZ/Skp1/	S_phase_kinase_associated_protein_1	12	1.35	2.59	no
+Spis_XP_022788279_1	EF-hand_7/	EF_hand_domain_family_member_B	9	7.63	2.58	no
+Spis_XP_022801973_1	DUF667/	cilia_and_flagella_associated_protein_20	17	3.78	2.58	no
+Spis_XP_022780291_1	UQ_con/	ubiquitin_conjugating_enzyme_E2_S	13	3.38	2.57	no
+Spis_XP_022788599_1	DUF1126/DUF1126/DUF1126/	EF_hand_domain_containing_2	9	2.56	2.57	no
+Spis_XP_022790948_1		dynein_regulatory_complex_subunit_7	9	2.84	2.57	no
+Spis_XP_022798313_1	DUF2205/	short_coiled_coil_protein	10	2.55	2.57	no
+Spis_XP_022783935_1	DNA_pol_delta_4/	DNA_polymerase_delta_4_accessory_subunit	9	3.9	2.56	no
+Spis_XP_022788999_1	HYLS1_C/	HYLS1_centriolar_and_ciliogenesis_associated	9	6.67	2.56	no
+Spis_XP_022793652_1	Thioredoxin/NDK/NDK/NDK/F5_F8_type_C/F5_F8_type_C/	NME_NM23_family_member_8	10	1.43	2.56	no
+Spis_XP_022779196_1	WD40/WD40/	cilia_and_flagella_associated_protein_44	12	0.88	2.53	no
+Spis_XP_022782287_1	DEAD/Helicase_C/DNA_pol_A/	DEAD.HG38.0:POLQ	8	11.76	2.52	no
+Spis_XP_022807396_1	DUF4464/	cilia_and_flagella_associated_protein_299	8	4.12	2.52	no
+Spis_XP_022808424_1	WH1/	Homer.HG2.4:like:WAS/WASL:likeclu:5	10	15.15	2.52	no
+Spis_XP_022784548_1	DHC_N2/AAA_6/Dynein_AAA_lid/AAA_7/AAA_lid_1/AAA_8/MT/AAA_9/Dynein_heavy/AAA_lid_11/Dynein_C/	dynein_axonemal_heavy_chain_6	11	1.05	2.51	no
+Spis_XP_022795841_1	Ribosomal_S26e/	ribosomal_protein_S26	36	0.47	2.51	no
+Spis_XP_022800474_1	Arf/Arf/	ADP_ribosylation_factor_1	21	0.47	2.51	no
+Spis_XP_022788741_1		uncharacterized protein LOC111328544 isoform X2	10	3.89	2.5	no
+Spis_XP_022787104_1	GTP_EFTU/EFG_IV/EFG_C/	eukaryotic_translation_elongation_factor_2	40	0.49	2.49	no
+Spis_XP_022806341_1	Ribosomal_L7Ae/	ribosomal_protein_L30	26	0.59	2.49	no
+Spis_XP_022780526_1	DUF4200/	coiled_coil_domain_containing_42	10	2.39	2.48	no
+Spis_XP_022782132_1	RFX_DNA_binding/	RFX.RFX1/RFX2/RFX3	7	3.43	2.48	yes
+Spis_XP_022785287_1		uncharacterized protein LOC111325689	21	0.81	2.48	no
+Spis_XP_022788434_1		Fas_binding_factor_1	15	2.51	2.48	no
+Spis_XP_022794987_1	HATPase_c_3/SMC_hinge/	structural_maintenance_of_chromosomes_flexible_hinge_domain_containing_1	10	1.57	2.48	no
+Spis_XP_022797908_1	Kinesin/MKLP1_Arf_bdg/	kinesin_family_member_23	9	8.18	2.48	no
+Spis_XP_022798139_1	POT1/POT1PC/	protection_of_telomeres_1	9	11.69	2.48	no
+Spis_XP_022801605_1	LRR_6/LRR_6/LRR_6/LRR_6/	leucine_rich_repeat_containing_74A	8	4.15	2.48	no
+Spis_XP_022802037_1		uncharacterized protein LOC111339617 isoform X1	7	7.37	2.48	no
+Spis_XP_022804414_1	FOP_dimer/	FGFR1_oncogene_partner	8	2.7	2.48	no
+Spis_XP_022788629_1	CybS/	succinate_dehydrogenase_complex_subunit_D	9	1.77	2.47	no
+Spis_XP_022786534_1	Pyridoxal_deC/	uncharacterized protein LOC111326727 isoform X1	8	2.76	2.46	no
+Spis_XP_022792490_1	Bromo_TP/	TATA_box_binding_protein_associated_factor_8	9	4.74	2.46	no
+Spis_XP_022784869_1	ATP-synt_ab_N/ATP-synt_ab/ATP-synt_ab_C/	ATP_synthase_F1_subunit_alpha	14	0.6	2.45	no
+Spis_XP_022777650_1	Radial_spoke/	radial_spoke_head_component_9	9	2.05	2.44	no
+Spis_XP_022793637_1		cilia_and_flagella_associated_protein_58	8	1.08	2.43	no
+Spis_XP_022794971_1	Taxilin/	taxilin_gamma	15	1.79	2.43	no
+Spis_XP_022783002_1		coiled_coil_domain_containing_15	10	21.28	2.42	no
+Spis_XP_022786314_1	TPR_16/Asp_Arg_Hydrox/	aspartate_beta_hydroxylase	8	1.81	2.42	no
+Spis_XP_022798566_1	Ank_2/Ank/Ank_2/Ank_2/	BCL3_transcription_coactivator	9	6.92	2.42	no
+Spis4374_1	WD40/WD40/WD40/WD40/	F_box_and_WD_repeat_domain_containing_10	8	1.78	2.41	no
+Spis_XP_022782255_1	ubiquitin/Ribosomal_S27/	ribosomal_protein_S27a	42	0.51	2.41	no
+Spis_XP_022786339_1	NYD-SP28/NYD-SP28_assoc/	dynein_regulatory_complex_subunit_1	12	2.12	2.41	no
+Spis_XP_022788392_1	COX7a/	uncharacterized protein LOC111328263	8	1.67	2.39	no
+Spis_XP_022802989_1	Peptidase_M16/Peptidase_M16_C/	ubiquinol_cytochrome_c_reductase_core_protein_2	11	1.24	2.39	no
+Spis_XP_022790937_1	MAJIN/	membrane_anchored_junction_protein	8	11.27	2.38	no
+Spis_XP_022798170_1	WD40/WD40/WD40/	fizzy_and_cell_division_cycle_20_related_1	7	2.73	2.38	no
+Spis_XP_022798441_1	Ank_2/Ank/	serine/threonine-protein phosphatase 6 regulatory ankyrin repeat subunit B-like	8	8	2.38	no
+Spis_XP_022801368_1	ANAPC15/	anaphase_promoting_complex_subunit_15	7	6.19	2.38	no
+Spis_XP_022803405_1		uncharacterized protein LOC111340771 isoform X3	7	4.29	2.38	no
+Spis_XP_022803598_1	zf-C2H2/zf-C2H2/zf-C2H2/zf-C2H2/zf-C2H2/zf-C2H2/zf-C2H2/	zinc_finger_protein_219	7	6.42	2.38	no
+Spis_XP_022779497_1	Tubulin/Tubulin_C/	tubulin_beta_4B_class_IVb	7	0.42	2.37	no
+Spis_XP_022788505_1		centrosomal_protein_70	14	0.78	2.37	no
+Spis_XP_022803544_1	DUF3496/	ankyrin_repeat_domain_26	9	3.09	2.37	no
+Spis_XP_022804394_1	RNA_pol_Rpb6/	RNA_polymerase_II_subunit_F	8	2.19	2.37	no
+Spis_XP_022785741_1	Cyclin_N/	cyclin_I	7	1.62	2.36	no
+Spis_XP_022790645_1	Ras/	RAN_member_RAS_oncogene_family	12	0.87	2.36	no
+Spis_XP_022803085_1	ECH_1/	chromodomain_Y_linked_2B	9	2.87	2.36	no
+Spis_XP_022787768_1	FtsH_ext/AAA/AAA_lid_3/Peptidase_M41/	AFG3_like_matrix_AAA_peptidase_subunit_2	9	0.83	2.35	no
+Spis_XP_022788094_1	Sec7_N/Sec7/	golgi_brefeldin_A_resistant_guanine_nucleotide_exchange_factor_1	12	0.93	2.35	no
+Spis_XP_022782042_1	Sad1_UNC/	Sad1_and_UNC84_domain_containing_2	6	5.56	2.34	no
+Spis_XP_022792430_1	WD40/WD40/	cilia_and_flagella_associated_protein_57	14	1.54	2.34	no
+Spis_XP_022798290_1	PPP1R35_C/	protein_phosphatase_1_regulatory_subunit_35	7	25.93	2.34	no
+Spis_XP_022800955_1		nuclear_mitotic_apparatus_protein_1	7	4.96	2.34	no
+Spis_XP_022780494_1	Pkinase/C1_1/PH/CNH/	Citron.HG1.0:CIT	9	3.15	2.32	no
+Spis_XP_022782354_1	UBA_4/	UBA_like_domain_containing_1	8	1.1	2.32	no
+Spis_XP_022785292_1	Pkinase/	Pkinase.HG106.1:AURKA/AURKB/AURKC	9	9.89	2.32	no
+Spis_XP_022790016_1	GAS/	growth_arrest_specific_8	8	5.23	2.32	no
+Spis_XP_022790987_1		golgin subfamily B member 1-like	9	14.52	2.32	no
+Spis_XP_022791027_1		sperm_tail_PG_rich_repeat_containing_4	8	4.73	2.32	no
+Spis_XP_022778947_1	Kinesin/	kinesin_family_member_C1	9	4.52	2.31	no
+Spis_XP_022784989_1	SET/	SET.HG12.0:KMT5B/KMT5C	11	1.19	2.31	no
+Spis_XP_022795432_1	Ribosomal_S8/	ribosomal_protein_S15a	22	0.55	2.31	no
+Spis_XP_022807200_1	IATP/	ATPase inhibitor A, mitochondrial-like	10	1.45	2.31	no
+Spis_XP_022786763_1	ECH_1/3HCDH_N/3HCDH/	hydroxyacyl_CoA_dehydrogenase_trifunctional_multienzyme_complex_subunit_alpha	9	0.87	2.3	no
+Spis_XP_022790954_1	Atg8/	microtubule_associated_protein_1_light_chain_3_gamma	8	1.47	2.29	no
+Spis_XP_022792231_1	DHC_N2/AAA_6/Dynein_AAA_lid/AAA_7/AAA_lid_1/AAA_8/MT/AAA_9/Dynein_heavy/AAA_lid_11/Dynein_C/	dynein_axonemal_heavy_chain_1	9	1.53	2.29	no
+Spis_XP_022800648_1		uncharacterized protein LOC111338421	8	1.15	2.29	no
+Spis_XP_022790480_1	UVR/Cnd3/	non_SMC_condensin_I_complex_subunit_G	7	6.19	2.28	no
+Spis_XP_022791445_1	Tim17/	translocase_of_inner_mitochondrial_membrane_17B	9	1.83	2.28	no
+Spis_XP_022793258_1		uncharacterized protein LOC111332224	11	0.9	2.28	no
+Spis_XP_022794734_1	Ribosomal_S11/	ribosomal_protein_S14	25	0.47	2.28	no
+Spis_XP_022799099_1	Rhomboid/	rhomboid_5_homolog_1	9	16.98	2.28	no
+Spis_XP_022800292_1	DHC_N1/DHC_N2/AAA_6/Dynein_AAA_lid/AAA_7/AAA_lid_1/AAA_8/MT/AAA_9/Dynein_heavy/AAA_lid_11/Dynein_C/	dynein_axonemal_heavy_chain_17	10	0.75	2.28	no
+Spis_XP_022804529_1	CEP44/	centrosomal_protein_44	7	41.18	2.28	no
+Spis_XP_022804613_1	ESSS/	uncharacterized protein LOC111341853	7	2.93	2.28	no
+Spis_XP_022809363_1		uncharacterized protein LOC111346339	13	0.8	2.28	no
+Spis_XP_022795286_1	COX5A/	cytochrome_c_oxidase_subunit_5A	13	0.6	2.27	no
+Spis_XP_022801276_1	Iso_dh/	isocitrate_dehydrogenase_NAD_3_non_catalytic_subunit_beta	8	1.31	2.27	no
+Spis_XP_022790229_1	Mt_ATP-synt_D/Mt_ATP-synt_D/	ATP_synthase_peripheral_stalk_subunit_d	11	0.85	2.26	no
+Spis_XP_022797771_1		uncharacterized protein LOC111336019	8	2.11	2.26	no
+Spis_XP_022807621_1	DEAD/Helicase_C/	DEAD.HG8.0:like:EIF4A1/EIF4A2/EIF4A3:likeclu:1/5	32	0.56	2.26	no
+Spis_XP_022791039_1	DnaJ/zf-C2H2_jaz/	zf-met.like:DNAJC21	8	1.15	2.25	yes
+Spis_XP_022798253_1	TMEM33_Pom33/	transmembrane_protein_33	9	1.52	2.25	no
+Spis_XP_022799036_1		uncharacterized protein LOC111337074 isoform X1	7	3.68	2.25	no
+Spis_XP_022780041_1	Na_H_Exchanger/Ion_trans/cNMP_binding/	ion-NaKCa.HG9.0:SLC9C1	6	6.82	2.24	no
+Spis_XP_022780841_1		uncharacterized protein LOC111322067 isoform X2	7	53.85	2.24	no
+Spis_XP_022781004_1	ig/	uncharacterized protein LOC111322203	7	2.77	2.24	no
+Spis_XP_022782165_1	Cyto_heme_lyase/	holocytochrome_c_synthase	7	3.61	2.24	no
+Spis_XP_022782902_1	Ion_trans/cNMP_binding/Ion_trans/	ion-NaKCa.HG11.3:like:CNGA1/CNGA2/CNGA3/CNGA4:likeclu:5	6	15	2.24	no
+Spis_XP_022782939_1		caldesmon-like	6	42.86	2.24	no
+Spis_XP_022785652_1	Sdh5/	succinate_dehydrogenase_complex_assembly_factor_2	7	4.27	2.24	no
+Spis_XP_022786566_1	NDK/Dpy-30/	NME_NM23_family_member_5	6	3.45	2.24	no
+Spis_XP_022788626_1	RIIa/IQ/IQ/	sperm_autoantigenic_protein_17	6	2.59	2.24	no
+Spis_XP_022790967_1		coiled_coil_domain_containing_61	6	3.33	2.24	no
+Spis_XP_022795877_1	PHD_2/zf-HC5HC2H_2/	PHD.HG11.0:JADE1/JADE2/JADE3	12	1.89	2.24	no
+Spis_XP_022795900_1	Mito_carr/Mito_carr/Mito_carr/	solute_carrier_family_25_member_36	6	2.55	2.24	no
+Spis_XP_022798862_1	Ion_trans/Ion_trans/	ion-NaKCa.HG6.5:CATSPER4	10	12.05	2.24	no
+Spis_XP_022799539_1	DUF4558/	chromosome_1_open_reading_frame_189	8	7.77	2.24	no
+Spis_XP_022800532_1		uncharaterized_LOC112694756	6	4.88	2.24	no
+Spis_XP_022802808_1	FOP_dimer/	FGFR1OP_N_terminal_like	6	3.23	2.24	no
+Spis_XP_022806502_1	E2F_TDP/E2F_TDP/	E2F_TDP.E2F7/E2F8	7	17.95	2.24	yes
+Spis_XP_022808173_1	TRAM_LAG1_CLN8/	TLC_domain_containing_3B	7	5.74	2.24	no
+Spis_XP_022809268_1	LRR_6/LRR_6/RanGAP1_C/	Ran_GTPase_activating_protein_1	8	1.72	2.24	no
+Spis_XP_022786715_1	2Fe-2S_thioredx/	NADH_ubiquinone_oxidoreductase_core_subunit_V2	7	2.13	2.23	no
+Spis_XP_022792754_1	zf-C3HC4_2/zf-TRAF/	TNF_receptor_associated_factor_6	12	0.54	2.23	no
+Spis6626_1			8	2.54	2.22	no
+Spis_XP_022786120_1	ANF_receptor/Lig_chan-Glu_bd/Lig_chan/CaM_bdg_C0/	ion-glutamate.HG3.0:GRIN1	9	1.81	2.22	no
+Spis_XP_022790593_1		coiled_coil_domain_containing_151	10	1.33	2.22	no
+Spis_XP_022798391_1	EIF4E-T/	eukaryotic_translation_initiation_factor_4E_nuclear_import_factor_1	12	0.92	2.22	no
+Spis_XP_022780220_1	BRE1/	coiled_coil_domain_containing_40	10	1.71	2.21	no
+Spis_XP_022780770_1	SCP-1/	synaptonemal_complex_protein_1	8	1.9	2.21	no
+Spis_XP_022789155_1	Ribonucleas_3_3/Ribonucleas_3_3/dsrm/	drosha_ribonuclease_III	6	1.97	2.21	no
+Spis_XP_022789851_1	TRAP-gamma/	signal_sequence_receptor_subunit_3	18	0.51	2.21	no
+Spis_XP_022779608_1	Anillin/PH/	anillin_actin_binding_protein	8	2.5	2.2	no
+Spis_XP_022793192_1	Complex1_49kDa/	NADH_ubiquinone_oxidoreductase_core_subunit_S2	8	1.47	2.2	no
+Spis5580_1	ATP-synt/DDE_Tnp_4/	ATP_synthase_F1_subunit_gamma	9	1.21	2.19	no
+Spis_XP_022794920_1	ubiquitin/ubiquitin/ubiquitin/ubiquitin/ubiquitin/ubiquitin/ubiquitin/	ubiquitin_C	67	0.37	2.19	no
+Spis_XP_022801444_1	IQ/	IQ_motif_containing_G	9	1.07	2.19	no
+Spis2203_1	RAMA/		9	0.89	2.18	no
+Spis_XP_022780691_1	Ion_trans_2/SBP_bac_3/	ion-glutamate.HG2.10:NA	6	2.65	2.18	no
+Spis_XP_022783877_1	Ribosomal_S19/	ribosomal_protein_S15	29	0.4	2.18	no
+Spis_XP_022786869_1	Ax_dynein_light/	axonemal_dynein_light_chain_domain_containing_1	9	1.57	2.18	no
+Spis_XP_022790452_1		dynein_axonemal_intermediate_chain_2	7	2.2	2.18	no
+Spis_XP_022802563_1	MBOAT/	lysophosphatidylcholine_acyltransferase_3	8	7.48	2.18	no
+Spis_XP_022807879_1	Pkinase/	Pkinase.HG153.0:STK11	11	1.59	2.18	no
+Spis_XP_022784624_1		vicilin-like seed storage protein At2g18540	7	2.65	2.16	no
+Spis_XP_022785243_1	JmjN/JmjC/PHD_2/zf-HC5HC2H_2/Tudor_2/Tudor_2/	CupinJmjC.HG6.0:AL451062/KDM4A/KDM4B/KDM4C/KDM4D/KDM4E/KDM4F	6	2.5	2.16	no
+Spis_XP_022779560_1	Ribosomal_L13e/	ribosomal_protein_L13	31	0.45	2.15	no
+Spis_XP_022781663_1		coiled-coil domain-containing protein 186-like	8	6.72	2.15	no
+Spis_XP_022781928_1		sperm_associated_antigen_8	6	5.71	2.15	no
+Spis_XP_022782353_1		uncharacterized protein LOC111323295	6	7.23	2.15	no
+Spis_XP_022783736_1	zf-nanos/	zf-nanos.HG1.1:NANOS1	6	3.45	2.15	no
+Spis_XP_022788879_1	HMMR_N/HMMR_C/	hyaluronan_mediated_motility_receptor	7	3.87	2.15	no
+Spis_XP_022792342_1		uncharacterized protein LOC111331483	9	0.61	2.15	no
+Spis_XP_022794533_1	BIR/	BIR.HG1.6:BIRC5	7	20	2.15	no
+Spis_XP_022798058_1	ARL2_Bind_BART/	ADP_ribosylation_factor_like_GTPase_2_binding_protein	6	3.43	2.15	no
+Spis_XP_022807598_1	HMG_box_2/HMG_box/	HMGbox_Sox.like:SSRP1	6	46.15	2.15	yes
+Spis_XP_022810310_1	RhoGAP/	Rho_GTPase_activating_protein_19	6	7.89	2.15	no
+Spis_XP_022781832_1	TPH/	cilia- and flagella-associated protein 53-like	9	0.79	2.14	no
+Spis_XP_022785118_1	DnaJ/Thioredoxin/Thioredoxin/Thioredoxin/Thioredoxin/	DnaJ_heat_shock_protein_family_Hsp40_member_C10	8	1.04	2.14	no
+Spis_XP_022796766_1	SH3BGR/	SH3_domain_binding_glutamate_rich_protein_like_3	8	1.05	2.14	no
+Spis_XP_022778307_1	GAS/	growth_arrest_specific_8	7	2.26	2.13	no
+Spis_XP_022783158_1	DUF4588/	chromosome_16_open_reading_frame_72	7	1.43	2.13	no
+Spis_XP_022794602_1	Dynein_attach_N/RPAP3_C/	family_with_sequence_similarity_187_member_A	7	2.3	2.12	no
+Spis_XP_022782890_1		BTB_domain_containing_16	7	2.29	2.11	no
+Spis_XP_022786265_1	Ion_trans/cNMP_binding/	ion-NaKCa.HG10.5:like:KCNH2/KCNH6/KCNH7:likeclu:3	7	18.42	2.11	no
+Spis_XP_022786926_1	Ank/Ank_5/SAM_1/	SAM.HG7.3:ASZ1	6	3.33	2.11	no
+Spis_XP_022787071_1	CH_2/ADK/	sperm_flagellar_2	12	0.74	2.11	no
+Spis_XP_022787538_1	SAP/DCR/	myb-like protein A isoform X4	5	7.04	2.11	no
+Spis_XP_022788440_1	Ribosomal_S4/S4/	ribosomal_protein_S9	23	0.39	2.11	no
+Spis_XP_022788652_1	Ribosomal_S6/	mitochondrial_ribosomal_protein_S6	5	2.63	2.11	no
+Spis_XP_022788892_1		uncharacterized protein LOC111328679	10	40	2.11	no
+Spis_XP_022789248_1	WW/	itchy_E3_ubiquitin_protein_ligase	8	1.02	2.11	no
+Spis_XP_022791169_1	MCM_N/MCM_OB/MCM/MCM_lid/	minichromosome_maintenance_complex_component_7	6	6.67	2.11	no
+Spis_XP_022793601_1	DUF1736/TPR_8/TPR_10/TPR_12/TPR_16/TPR_1/	transmembrane_O_mannosyltransferase_targeting_cadherins_4	5	2.92	2.11	no
+Spis_XP_022794991_1	RRM_1/	RRM.HG5.0:SF3B6	11	0.68	2.11	no
+Spis_XP_022798143_1	FAM183/	family_with_sequence_similarity_183_member_A	5	3.55	2.11	no
+Spis_XP_022801446_1	Carb_anhydrase/	carbonic_anhydrase_7	5	4.17	2.11	no
+Spis_XP_022805750_1	TACC_C/	transforming_acidic_coiled_coil_containing_protein_1	9	1.62	2.11	no
+Spis_XP_022806277_1	cNMP_binding/cNMP_binding/	protein_kinase_cAMP_dependent_type_II_regulatory_subunit_alpha	25	0.62	2.11	no
+Spis_XP_022807121_1	Atg8/	microtubule_associated_protein_1_light_chain_3_alpha	6	2.42	2.11	no
+Spis_XP_022809535_1	Pkinase/	Pkinase.HG73.0:like:DYRK2/DYRK3:likeclu:2	7	2.42	2.11	no
+Spis_XP_022793183_1	TPH/	cilia_and_flagella_associated_protein_45	7	0.82	2.1	no
+Spis14871_1	MFS_1/	solute_carrier_family_16_member_10	11	17.74	2.09	no
+Spis_XP_022781556_1	Tektin/Tektin/	tektin_1	7	3.72	2.09	no
+Spis_XP_022788131_1		uncharacterized protein LOC111328043	7	43.75	2.09	no
+Spis_XP_022795428_1	GDPD/	glycerophosphodiester_phosphodiesterase_1	7	4.02	2.09	no
+Spis_XP_022795925_1	ACBP/	diazepam_binding_inhibitor_acyl_CoA_binding_protein	7	2.11	2.09	no
+Spis_XP_022801815_1	GTSE1_N/	G2_and_S_phase_expressed_1	7	11.11	2.09	no
+Spis_XP_022802100_1		uncharacterized protein LOC111339663	10	0.25	2.09	no
+Spis_XP_022804075_1	Cyclin_N2/Cyclin_N/Cyclin_C/	cyclin_A1	7	24.14	2.09	no
+Spis_XP_022806603_1		transmembrane_protein_168	15	7.77	2.09	no
+Spis_XP_022809386_1	UQ_con/	ubiquitin_conjugating_enzyme_E2_J2	8	1.08	2.09	no
+Spis_XP_022789709_1	Stathmin/	nucleolar protein 58-like	10	2.5	2.08	no
+Spis_XP_022793393_1		putative uncharacterized protein DDB_G0274435	10	0.8	2.08	no
+Spis_XP_022801656_1	Mito_carr/Mito_carr/Mito_carr/	solute_carrier_family_25_member_20	7	1.29	2.08	no
+Spis_XP_022803292_1	COX7a/	cytochrome_c_oxidase_subunit_7A2_like	9	0.68	2.08	no
+Spis_XP_022806839_1	Ubiq_cyt_C_chap/	ubiquinol_cytochrome_c_reductase_complex_assembly_factor_1	6	1.58	2.08	no
+Spis_XP_022789645_1	Ribosomal_S24e/	ribosomal_protein_S24	25	0.39	2.07	no
+Spis_XP_022781563_1	HU-CCDC81_euk_1/HU-CCDC81_euk_2/	coiled_coil_domain_containing_81	7	1.54	2.06	no
+Spis_XP_022786951_1		cell division cycle-associated protein 3-like	9	15.79	2.06	no
+Spis_XP_022788101_1	UCR_14kD/	ubiquinol_cytochrome_c_reductase_binding_protein	9	0.8	2.06	no
+Spis_XP_022789420_1		uncharacterized protein LOC111329084	8	5.56	2.06	no
+Spis_XP_022791827_1	PP2C/	pyruvate_dehyrogenase_phosphatase_catalytic_subunit_2	7	1.7	2.06	no
+Spis_XP_022792818_1	DC_STAMP/DC_STAMP/	DC_STAMP_domain_containing_2	8	0.89	2.06	no
+Spis_XP_022794200_1	IBB/Arm/Arm/Arm/Arm/Arm/Arm/Arm/Arm_3/	karyopherin_subunit_alpha_2	6	2.08	2.06	no
+Spis_XP_022795069_1	Peptidase_C98/	ubiquitin_specific_peptidase_like_1	7	2.21	2.06	no
+Spis_XP_022795250_1		uncharacterized protein LOC111333877	9	45	2.06	no
+Spis_XP_022808255_1		mucin-17-like	9	42.86	2.06	no
+Spis_XP_022809298_1	hSac2/	tumor_protein_p63_regulated_1_like	9	0.71	2.06	no
+Spis15190_1	NADH_B2/		6	1.37	2.05	no
+Spis_XP_022779724_1	CI-B14_5a/	novel_transcript	6	2.65	2.05	no
+Spis_XP_022785189_1	AWS/SET/WW/SRI/	SET.HG4.1:SETD2	7	1.69	2.05	no
+Spis_XP_022785906_1	FCH/SH3_9/	nitric_oxide_synthase_trafficking	7	1.09	2.05	no
+Spis_XP_022791037_1	IRF-2BP1_2/	interferon_regulatory_factor_2_binding_protein_like	9	0.88	2.05	no
+Spis_XP_022784080_1		testis_expressed_9	6	2.01	2.04	no
+Spis_XP_022790135_1	Choline_transpo/	solute_carrier_family_44_member_4	12	0.58	2.04	no
+Spis_XP_022793663_1		uncharacterized protein LOC111332568 isoform X2	6	2.17	2.04	no
+Spis_XP_022792331_1		uncharacterized protein C10orf67, mitochondrial-like isoform X1	8	0.86	2.03	no
+Spis_XP_022799617_1	Catalase/Catalase-rel/	catalase	6	1.83	2.03	no
+Spis_XP_022793439_1		synaptosome_associated_protein_29	6	1.3	2.02	no
+Spis_XP_022794371_1	ERO1/	endoplasmic_reticulum_oxidoreductase_1_beta	9	1.49	2.02	no
+Spis_XP_022797723_1	DHC_N1/DHC_N2/AAA_6/Dynein_AAA_lid/AAA_7/AAA_lid_1/AAA_8/MT/AAA_9/Dynein_heavy/AAA_lid_11/Dynein_C/	dynein_axonemal_heavy_chain_2	8	0.89	2.02	no
+Spis_XP_022806327_1	VKG_Carbox/	gamma_glutamyl_carboxylase	7	1.54	2.02	no
+Spis_XP_022806920_1	DUF4550/	KIAA1257	8	2.46	2.02	no
+Spis13_1			5	15.62	2.01	no
+Spis5567_1			7	5.69	2.01	no
+Spis_XP_022778612_1	Thioredoxin/Thioredoxin/	DnaJ_heat_shock_protein_family_Hsp40_member_C10	5	4.27	2.01	no
+Spis_XP_022779145_1	RRM_1/	RRM.HG47.0:RBMX2	5	1.81	2.01	no
+Spis_XP_022779240_1	Pkinase/	Pkinase.HG54.6:CDK2/CDK3	5	6.85	2.01	no
+Spis_XP_022779721_1	Autophagy_act_C/	autophagy_related_10	5	2.7	2.01	no
+Spis_XP_022781056_1		uncharacterized protein LOC111322247	5	7.94	2.01	no
+Spis_XP_022783655_1	RINGv/	membrane_associated_ring_CH_type_finger_2	6	31.58	2.01	no
+Spis_XP_022784841_1	Hist_deacetyl/	Hist_deacetyl.HG1.0:HDAC8	5	2.37	2.01	no
+Spis_XP_022785666_1	Forkhead/	Forkhead.FOXM1	5	23.81	2.01	yes
+Spis_XP_022787648_1	LRR_8/	protein_phosphatase_1_regulatory_subunit_42	6	2.97	2.01	no
+Spis_XP_022788819_1	KIAA1430/	cilia_and_flagella_associated_protein_97	5	3.18	2.01	no
+Spis_XP_022790125_1		uncharacterized protein LOC111329644 isoform X1	5	12.5	2.01	no
+Spis_XP_022790969_1		uncharacterized protein LOC111330391	7	2.95	2.01	no
+Spis_XP_022791525_1		uncharacterized protein LOC111330829	6	4.38	2.01	no
+Spis_XP_022793087_1		uncharacterized protein LOC111332085	5	6.58	2.01	no
+Spis_XP_022793124_1		sarcoplasmic reticulum histidine-rich calcium-binding protein-like	7	0.68	2.01	no
+Spis_XP_022798616_1	LRR_6/LRR_6/	centrosomal_protein_78	6	5.17	2.01	no
+Spis_XP_022799828_1	EF-hand_8/EF-hand_7/EF-hand_8/EF-hand_7/	hippocalcin_like_1	7	0.93	2.01	no
+Spis_XP_022803512_1		centromere-associated protein E-like	5	3.07	2.01	no
+Spis_XP_022804342_1	Methyltr_RsmB-F/	NOP2_Sun_RNA_methyltransferase_family_member_7	5	4.5	2.01	no
+Spis_XP_022807842_1	Elong_Iki1/Elong_Iki1/	elongator_acetyltransferase_complex_subunit_5	5	2.44	2.01	no
+Spis_XP_022810216_1	Ion_trans/	ion-NaKCa.HG20.0:NA	5	17.24	2.01	no
+Spis_XP_022781313_1	Pro_isomerase/	peptidylprolyl_isomerase_like_6	6	2.11	2	no
+Spis_XP_022785845_1	Metallophos/	metallophosphoesterase 1 homolog	6	1.2	2	no
+Spis_XP_022785960_1	Erf4/	golgin_A7	6	1.63	2	no
+Spis_XP_022797287_1	IPK/	inositol_hexakisphosphate_kinase_1	6	0.83	2	no
+Spis_XP_022800765_1	DnaJ/	DnaJ_heat_shock_protein_family_Hsp40_member_C25	7	0.95	2	no
